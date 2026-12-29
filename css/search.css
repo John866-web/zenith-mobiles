@@ -1,0 +1,457 @@
+
+/* =====================================================
+   ZENITH MOBILES
+   PREMIUM LIVE SEARCH SYSTEM
+   FILE: search.css
+===================================================== */
+
+
+/* =====================================================
+   01. SEARCH VARIABLES
+===================================================== */
+
+:root {
+    --search-primary: #111827;
+    --search-accent: #635bff;
+    --search-text: #1f2937;
+    --search-muted: #8b95a5;
+    --search-border: #e8eaf0;
+    --search-surface: #ffffff;
+    --search-soft: #f7f8fc;
+    --search-radius: 18px;
+    --search-shadow: 0 18px 55px rgba(17, 24, 39, 0.12);
+}
+
+
+/* =====================================================
+   02. SEARCH WRAPPER
+===================================================== */
+
+.search-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 560px;
+    margin: 0 auto;
+    z-index: 100;
+}
+
+.search-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 54px;
+    padding: 0 18px;
+    background: var(--search-surface);
+    border: 1px solid var(--search-border);
+    border-radius: 14px;
+    transition: all 0.3s ease;
+}
+
+.search-box:focus-within {
+    border-color: var(--search-accent);
+    box-shadow: 0 0 0 4px rgba(99, 91, 255, 0.09);
+}
+
+.search-icon {
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+    color: var(--search-muted);
+    margin-right: 12px;
+}
+
+#productSearch {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--search-text);
+    font-size: 14px;
+    font-weight: 500;
+    font-family: inherit;
+}
+
+#productSearch::placeholder {
+    color: #a3aab7;
+    font-weight: 400;
+}
+
+#productSearch::-webkit-search-cancel-button {
+    cursor: pointer;
+}
+
+
+/* =====================================================
+   03. SEARCH SUGGESTIONS PANEL
+===================================================== */
+
+#searchSuggestions {
+    position: absolute;
+    top: calc(100% + 12px);
+    left: 0;
+    width: 100%;
+    max-height: 440px;
+    overflow-y: auto;
+    background: var(--search-surface);
+    border: 1px solid var(--search-border);
+    border-radius: var(--search-radius);
+    box-shadow: var(--search-shadow);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: opacity 0.25s ease,
+                transform 0.25s ease,
+                visibility 0.25s ease;
+    z-index: 999;
+}
+
+#searchSuggestions.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+#searchSuggestions::-webkit-scrollbar {
+    width: 5px;
+}
+
+#searchSuggestions::-webkit-scrollbar-thumb {
+    background: #d9dce5;
+    border-radius: 10px;
+}
+
+
+/* =====================================================
+   04. SEARCH RESULTS HEADING
+===================================================== */
+
+.search-results-heading {
+    padding: 17px 20px 11px;
+    color: var(--search-muted);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+
+/* =====================================================
+   05. INDIVIDUAL SUGGESTION
+===================================================== */
+
+.search-suggestion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 13px 20px;
+    color: var(--search-text);
+    text-decoration: none;
+    border-bottom: 1px solid #f1f2f6;
+    transition: background 0.25s ease,
+                padding 0.25s ease;
+}
+
+.search-suggestion:last-of-type {
+    border-bottom: none;
+}
+
+.search-suggestion:hover,
+.search-suggestion:focus-visible {
+    background: #f7f7ff;
+    padding-left: 25px;
+    outline: none;
+}
+
+.suggestion-info {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    min-width: 0;
+    gap: 13px;
+}
+
+.suggestion-info img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    flex-shrink: 0;
+    padding: 5px;
+    background: var(--search-soft);
+    border-radius: 12px;
+}
+
+.suggestion-info h4 {
+    margin: 0 0 5px;
+    color: var(--search-text);
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.suggestion-info p {
+    margin: 0;
+    color: var(--search-muted);
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.suggestion-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    color: var(--search-muted);
+    background: var(--search-soft);
+    border-radius: 50%;
+    transition: all 0.25s ease;
+}
+
+.search-suggestion:hover .suggestion-arrow {
+    color: #ffffff;
+    background: var(--search-accent);
+    transform: translateX(3px);
+}
+
+
+/* =====================================================
+   06. EMPTY SEARCH STATE
+===================================================== */
+
+.search-empty {
+    padding: 35px 20px;
+    text-align: center;
+    color: var(--search-muted);
+}
+
+.search-empty i,
+.search-empty svg {
+    display: block;
+    width: 35px;
+    height: 35px;
+    margin: 0 auto 12px;
+    color: #b5bac7;
+}
+
+.search-empty h4 {
+    margin: 0 0 7px;
+    color: var(--search-text);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.search-empty p {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+
+/* =====================================================
+   07. VIEW ALL RESULTS
+===================================================== */
+
+.view-all-results {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    margin: 8px 12px 12px;
+    padding: 13px;
+    color: var(--search-accent);
+    background: #f4f3ff;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 750;
+    transition: all 0.25s ease;
+}
+
+.view-all-results:hover {
+    color: #ffffff;
+    background: var(--search-accent);
+}
+
+
+/* =====================================================
+   08. RECENT SEARCH SECTION
+===================================================== */
+
+.recent-search-section {
+    padding: 15px 18px 18px;
+    background: var(--search-surface);
+    border: 1px solid var(--search-border);
+    border-radius: var(--search-radius);
+    box-shadow: var(--search-shadow);
+}
+
+.recent-search-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.recent-search-header h4 {
+    margin: 0;
+    color: var(--search-text);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+#clearRecentSearches {
+    padding: 5px 8px;
+    color: var(--search-accent);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 700;
+    transition: color 0.2s ease;
+}
+
+#clearRecentSearches:hover {
+    color: #e34c68;
+}
+
+
+/* =====================================================
+   09. RECENT SEARCH ITEMS
+===================================================== */
+
+.recent-search-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 10px 11px;
+    color: var(--search-text);
+    background: transparent;
+    border: none;
+    border-radius: 9px;
+    text-align: left;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.recent-search-item:hover {
+    color: var(--search-accent);
+    background: #f5f4ff;
+}
+
+.recent-search-item svg,
+.recent-search-item i {
+    width: 15px;
+    height: 15px;
+    color: var(--search-muted);
+}
+
+.recent-empty {
+    padding: 16px 8px;
+    color: var(--search-muted);
+    text-align: center;
+    font-size: 12px;
+}
+
+
+/* =====================================================
+   10. SEARCH ACCESSIBILITY
+===================================================== */
+
+.search-suggestion:focus-visible,
+.view-all-results:focus-visible,
+.recent-search-item:focus-visible,
+#clearRecentSearches:focus-visible {
+    outline: 2px solid var(--search-accent);
+    outline-offset: 3px;
+}
+
+
+/* =====================================================
+   11. TABLET RESPONSIVE
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .search-wrapper {
+        max-width: 100%;
+    }
+
+    .search-box {
+        height: 50px;
+        padding: 0 15px;
+    }
+
+    #searchSuggestions {
+        max-height: 380px;
+    }
+
+    .search-suggestion {
+        padding: 12px 15px;
+    }
+
+    .search-results-heading {
+        padding-left: 15px;
+    }
+
+}
+
+
+/* =====================================================
+   12. MOBILE RESPONSIVE
+===================================================== */
+
+@media (max-width: 480px) {
+
+    .search-box {
+        height: 47px;
+        border-radius: 11px;
+    }
+
+    #productSearch {
+        font-size: 13px;
+    }
+
+    #searchSuggestions {
+        top: calc(100% + 8px);
+        max-height: 340px;
+        border-radius: 13px;
+    }
+
+    .suggestion-info img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .suggestion-info h4 {
+        font-size: 12px;
+    }
+
+    .suggestion-info p {
+        font-size: 11px;
+    }
+
+    .search-suggestion {
+        gap: 8px;
+        padding: 11px 12px;
+    }
+
+    .recent-search-section {
+        padding: 13px;
+    }
+
+}
+
+
+/* =====================================================
+   END OF SEARCH CSS
+===================================================== */

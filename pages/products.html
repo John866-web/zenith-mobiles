@@ -1,0 +1,306 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore premium smartphones at Zenith Mobiles.">
+    <meta name="theme-color" content="#080B14">
+
+    <title>Explore Smartphones | ZENITH MOBILES</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/products.css">
+    <link rel="stylesheet" href="../css/search.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/utilities.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="main-header">
+
+        <div class="header-container">
+
+            <a href="../index.html" class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-bolt"></i>
+                </div>
+
+                <div class="logo-text">
+                    <h2>ZENITH<span>.</span></h2>
+                    <small>MOBILES</small>
+                </div>
+            </a>
+
+            <nav class="navigation" id="navigation">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="products.html" class="nav-link active">Smartphones</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+
+                <a href="wishlist.html" class="header-icon" aria-label="Wishlist">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="action-count" id="wishlistCount">0</span>
+                </a>
+
+                <a href="cart.html" class="header-icon" aria-label="Cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="action-count" id="cartCount">0</span>
+                </a>
+
+                <button class="mobile-menu-btn" id="mobileMenuBtn"
+                    aria-label="Toggle navigation" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- PRODUCTS HERO -->
+    <section class="products-section">
+
+        <div class="container">
+
+            <div class="products-header">
+
+                <div class="products-heading">
+
+                    <span class="section-tag">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                        THE ZENITH COLLECTION
+                    </span>
+
+                    <h1>Find Your Next <span>Upgrade.</span></h1>
+
+                    <p>
+                        Explore our curated collection of premium smartphones.
+                        Discover powerful performance, beautiful design and
+                        technology made for your everyday life.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- SEARCH -->
+            <div class="product-search-area">
+
+                <div class="search-wrapper">
+
+                    <div class="search-box">
+
+                        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+
+                        <input
+                            type="search"
+                            id="productSearch"
+                            placeholder="Search smartphones, brands..."
+                            autocomplete="off"
+                            aria-label="Search smartphones">
+
+                        <button type="button" class="search-clear" hidden
+                            aria-label="Clear search">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+
+                    </div>
+
+                    <div id="searchSuggestions" class="search-suggestions"></div>
+
+                </div>
+
+            </div>
+
+
+            <!-- FILTER TOOLBAR -->
+            <div class="product-toolbar">
+
+                <div class="product-filters">
+
+                    <button class="product-filter active" data-category="all">
+                        All Devices
+                    </button>
+
+                    <button class="product-filter" data-category="apple">
+                        Apple
+                    </button>
+
+                    <button class="product-filter" data-category="samsung">
+                        Samsung
+                    </button>
+
+                    <button class="product-filter" data-category="oneplus">
+                        OnePlus
+                    </button>
+
+                    <button class="product-filter" data-category="google">
+                        Google
+                    </button>
+
+                </div>
+
+
+                <div class="product-sort">
+
+                    <label for="sortProducts">Sort by</label>
+
+                    <select id="sortProducts">
+                        <option value="featured">Featured</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="rating">Top Rated</option>
+                        <option value="name">Name</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- RESULT COUNT -->
+            <div class="products-result-header">
+
+                <div>
+                    <span class="result-label">OUR COLLECTION</span>
+                    <h2>Explore Smartphones</h2>
+                </div>
+
+                <p id="resultCount">Loading products...</p>
+
+            </div>
+
+
+            <!-- PRODUCT GRID -->
+            <div class="products-grid" id="productGrid">
+
+                <!-- Products generated dynamically by products.js -->
+
+            </div>
+
+
+            <!-- EMPTY STATE -->
+            <div id="noProductsFound" class="no-products-found" hidden>
+
+                <div class="no-products-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+
+                <h2>No Products Found</h2>
+
+                <p>
+                    We couldn't find any smartphones matching your search.
+                    Try another keyword or category.
+                </p>
+
+                <button type="button" class="product-filter active"
+                    data-category="all">
+                    View All Products
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <div class="footer-grid">
+
+                <div class="footer-brand">
+
+                    <a href="../index.html" class="footer-logo">
+                        <span class="footer-logo-icon">
+                            <i class="fa-solid fa-bolt"></i>
+                        </span>
+
+                        <span class="footer-logo-text">
+                            ZENITH<span>.</span>
+                        </span>
+                    </a>
+
+                    <p class="footer-brand-description">
+                        Discover technology that moves you forward.
+                        Experience premium smartphones with Zenith Mobiles.
+                    </p>
+
+                </div>
+
+                <div class="footer-column">
+                    <h3>Explore</h3>
+
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="products.html">Smartphones</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+
+                    <ul class="footer-links">
+                        <li><a href="wishlist.html">Wishlist</a></li>
+                        <li><a href="cart.html">Shopping Cart</a></li>
+                        <li><a href="compare.html">Compare</a></li>
+                        <li><a href="checkout.html">Checkout</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p class="footer-copyright">
+                    © <span id="currentYear"></span>
+                    ZENITH MOBILES. All rights reserved.
+                </p>
+
+                <div class="footer-bottom-links">
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Support</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="../js/cart.js"></script>
+    <script src="../js/products.js"></script>
+    <script src="../js/search.js"></script>
+    <script src="../js/wishlist.js"></script>
+    <script src="../js/script.js"></script>
+    <script src="../js/animations.js"></script>
+
+</body>
+</html>

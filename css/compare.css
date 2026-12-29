@@ -1,0 +1,683 @@
+
+/* =====================================================
+   ZENITH MOBILES
+   PREMIUM PRODUCT COMPARISON EXPERIENCE
+   FILE: css/compare.css
+===================================================== */
+
+/* ==========================================
+   01. ROOT VARIABLES
+========================================== */
+
+:root {
+    --compare-primary: #171827;
+    --compare-accent: #705cf6;
+    --compare-accent-light: #eeeaff;
+    --compare-text: #202133;
+    --compare-muted: #85869a;
+    --compare-border: #e9e9f0;
+    --compare-surface: #ffffff;
+    --compare-background: #f7f7fb;
+    --compare-success: #159b72;
+    --compare-danger: #e05263;
+    --compare-radius: 18px;
+    --compare-shadow: 0 12px 45px rgba(30, 30, 60, 0.045);
+}
+
+/* ==========================================
+   02. MAIN PAGE
+========================================== */
+
+.compare-page {
+    width: min(1200px, 92%);
+    min-height: 75vh;
+    margin: 0 auto;
+    padding: 55px 0 100px;
+    color: var(--compare-text);
+}
+
+/* ==========================================
+   03. HEADER
+========================================== */
+
+.compare-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 35px;
+}
+
+.compare-header > div:first-child {
+    max-width: 650px;
+}
+
+.section-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--compare-accent);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.compare-header h1 {
+    margin: 14px 0 12px;
+    color: var(--compare-primary);
+    font-family: "Outfit", sans-serif;
+    font-size: clamp(34px, 4vw, 49px);
+    font-weight: 800;
+    letter-spacing: -1.8px;
+    line-height: 1.15;
+}
+
+.compare-header p {
+    max-width: 520px;
+    margin: 0;
+    color: var(--compare-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* ==========================================
+   04. HEADER ACTIONS
+========================================== */
+
+.compare-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.compare-actions > span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    min-height: 45px;
+    padding: 0 16px;
+    background: var(--compare-surface);
+    border: 1px solid var(--compare-border);
+    border-radius: 11px;
+    color: var(--compare-muted);
+    font-size: 12px;
+    font-weight: 650;
+}
+
+.compare-actions > span strong {
+    color: var(--compare-accent);
+    font-size: 18px;
+    font-weight: 850;
+}
+
+#clearCompare {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 45px;
+    padding: 0 18px;
+    color: var(--compare-danger);
+    background: #fff3f4;
+    border: 1px solid #ffe0e4;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 750;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+#clearCompare:hover:not(:disabled) {
+    color: white;
+    background: var(--compare-danger);
+    border-color: var(--compare-danger);
+    transform: translateY(-2px);
+}
+
+#clearCompare:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+/* ==========================================
+   05. NOTIFICATIONS
+========================================== */
+
+.compare-message {
+    position: fixed;
+    top: 90px;
+    right: 25px;
+    z-index: 9999;
+    width: fit-content;
+    max-width: min(420px, calc(100% - 30px));
+    padding: 15px 22px;
+    border-radius: 11px;
+    background: var(--compare-primary);
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-12px);
+    transition:
+        opacity 0.3s ease,
+        visibility 0.3s ease,
+        transform 0.3s ease;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.compare-message.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.compare-message.error {
+    background: #c94c5d;
+}
+
+.compare-message.success {
+    background: var(--compare-success);
+}
+
+/* ==========================================
+   06. COMPARISON CONTAINER
+========================================== */
+
+#compareProducts {
+    width: 100%;
+    min-width: 0;
+}
+
+#compareProducts:empty {
+    display: none;
+}
+
+/* ==========================================
+   07. EMPTY STATE
+========================================== */
+
+.compare-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 390px;
+    padding: 65px 25px;
+    text-align: center;
+    background: var(--compare-surface);
+    border: 1px solid var(--compare-border);
+    border-radius: 22px;
+    box-shadow: var(--compare-shadow);
+}
+
+.compare-empty-icon {
+    display: grid;
+    place-items: center;
+    width: 88px;
+    height: 88px;
+    margin: 0 auto 24px;
+    border-radius: 25px;
+    background: var(--compare-accent-light);
+    color: var(--compare-accent);
+    font-size: 36px;
+}
+
+.compare-empty h2 {
+    margin: 0 0 12px;
+    color: var(--compare-primary);
+    font-family: "Outfit", sans-serif;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.compare-empty p {
+    max-width: 430px;
+    margin: 0 0 25px;
+    color: var(--compare-muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.compare-empty a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 47px;
+    padding: 0 24px;
+    border-radius: 10px;
+    background: var(--compare-accent);
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 750;
+    transition: all 0.25s ease;
+}
+
+.compare-empty a:hover {
+    background: #5743d5;
+    transform: translateY(-3px);
+}
+
+/* ==========================================
+   08. COMPARISON TABLE WRAPPER
+========================================== */
+
+.compare-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    background: var(--compare-surface);
+    border: 1px solid var(--compare-border);
+    border-radius: 18px;
+    box-shadow: var(--compare-shadow);
+    scrollbar-width: thin;
+    scrollbar-color: #c9c4ee #f3f2fa;
+}
+
+.compare-table-wrapper::-webkit-scrollbar {
+    height: 7px;
+}
+
+.compare-table-wrapper::-webkit-scrollbar-track {
+    background: #f3f2fa;
+}
+
+.compare-table-wrapper::-webkit-scrollbar-thumb {
+    background: #c9c4ee;
+    border-radius: 10px;
+}
+
+.compare-table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+/* ==========================================
+   09. TABLE CELLS
+========================================== */
+
+.compare-table th,
+.compare-table td {
+    padding: 20px 18px;
+    text-align: center;
+    border-bottom: 1px solid var(--compare-border);
+    font-size: 13px;
+    vertical-align: middle;
+}
+
+.compare-table thead th {
+    border-bottom: 1px solid var(--compare-border);
+}
+
+.compare-table .spec-heading {
+    width: 190px;
+    background: #fafaff;
+    color: var(--compare-primary);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.compare-table tbody th {
+    width: 190px;
+    text-align: left;
+    background: #fafaff;
+    color: #68697c;
+    font-weight: 700;
+}
+
+.compare-table tbody td {
+    color: var(--compare-text);
+    line-height: 1.6;
+    font-weight: 500;
+}
+
+/* ==========================================
+   10. PRODUCT HEADINGS
+========================================== */
+
+.compare-product-heading {
+    position: relative;
+    padding: 35px 20px !important;
+    background: #ffffff;
+}
+
+.compare-product-heading img {
+    display: block;
+    width: 125px;
+    height: 145px;
+    object-fit: contain;
+    margin: 10px auto 20px;
+    transition: transform 0.3s ease;
+}
+
+.compare-product-heading:hover img {
+    transform: translateY(-7px);
+}
+
+.compare-product-heading h3 {
+    margin: 0 0 7px;
+    color: var(--compare-primary);
+    font-family: "Outfit", sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+    line-height: 1.5;
+}
+
+.compare-product-heading > span {
+    display: block;
+    margin-bottom: 15px;
+    color: var(--compare-muted);
+    font-size: 12px;
+}
+
+.compare-product-heading a {
+    display: inline-block;
+    color: var(--compare-accent);
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.compare-product-heading a:hover {
+    text-decoration: underline;
+}
+
+/* ==========================================
+   11. REMOVE BUTTON
+========================================== */
+
+.remove-compare {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 50%;
+    background: #f4f4f8;
+    color: #8c8d9e;
+    font-size: 19px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.remove-compare:hover {
+    background: #ffe8eb;
+    color: var(--compare-danger);
+    transform: rotate(90deg);
+}
+
+/* ==========================================
+   12. ADD PHONE COLUMN
+========================================== */
+
+.add-compare-column {
+    min-width: 150px;
+    background: #fafaff;
+}
+
+.add-compare-column a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    color: var(--compare-muted);
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.add-compare-column a span {
+    display: grid;
+    place-items: center;
+    width: 55px;
+    height: 55px;
+    border: 1px dashed #aaa6d9;
+    border-radius: 50%;
+    color: var(--compare-accent);
+    font-size: 30px;
+    transition: all 0.3s ease;
+}
+
+.add-compare-column a:hover span {
+    background: var(--compare-accent);
+    color: white;
+    border-color: var(--compare-accent);
+}
+
+/* ==========================================
+   13. BEST VALUE
+========================================== */
+
+.best-value {
+    color: var(--compare-success) !important;
+    background: #f3fcf8 !important;
+    font-weight: 800 !important;
+}
+
+.best-value-label {
+    display: block;
+    width: fit-content;
+    margin: 6px auto 0;
+    padding: 4px 8px;
+    border-radius: 5px;
+    background: #dff7ed;
+    color: #12845f;
+    font-size: 9px;
+    font-weight: 800;
+}
+
+/* ==========================================
+   14. ROW HOVER
+========================================== */
+
+.compare-table tbody tr {
+    transition: background 0.25s ease;
+}
+
+.compare-table tbody tr:hover {
+    background: #faf9ff;
+}
+
+.compare-table tbody tr:last-child th,
+.compare-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* ==========================================
+   15. PRODUCT COMPARE BUTTON
+========================================== */
+
+.compare-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 10px 15px;
+    border: 1px solid var(--compare-border);
+    border-radius: 8px;
+    background: white;
+    color: var(--compare-text);
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.compare-btn:hover {
+    color: var(--compare-accent);
+    border-color: var(--compare-accent);
+    background: var(--compare-accent-light);
+}
+
+.compare-btn.compare-added {
+    color: var(--compare-success);
+    border-color: #bcebd8;
+    background: #f0fbf6;
+}
+
+/* ==========================================
+   16. TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 1024px) {
+
+    .compare-page {
+        width: 94%;
+    }
+
+    .compare-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .compare-actions {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+}
+
+/* ==========================================
+   17. MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 600px) {
+
+    .compare-page {
+        width: 92%;
+        padding: 35px 0 65px;
+    }
+
+    .compare-header {
+        gap: 22px;
+        margin-bottom: 25px;
+    }
+
+    .section-label {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .compare-header h1 {
+        font-size: 32px;
+        letter-spacing: -1px;
+    }
+
+    .compare-header p {
+        font-size: 12px;
+    }
+
+    .compare-actions {
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .compare-actions > span {
+        min-height: 42px;
+        padding: 0 12px;
+        font-size: 11px;
+    }
+
+    .compare-actions > span strong {
+        font-size: 16px;
+    }
+
+    #clearCompare {
+        min-height: 42px;
+        padding: 0 13px;
+        font-size: 10px;
+    }
+
+    .compare-empty {
+        min-height: 350px;
+        padding: 45px 16px;
+    }
+
+    .compare-empty h2 {
+        font-size: 21px;
+    }
+
+    .compare-empty p {
+        font-size: 12px;
+    }
+
+    .compare-table {
+        min-width: 680px;
+    }
+
+    .compare-table th,
+    .compare-table td {
+        padding: 15px 12px;
+        font-size: 11px;
+    }
+
+    .compare-product-heading {
+        padding: 30px 12px !important;
+    }
+
+    .compare-product-heading img {
+        width: 90px;
+        height: 115px;
+    }
+
+    .compare-product-heading h3 {
+        font-size: 12px;
+    }
+
+    .compare-product-heading > span {
+        font-size: 10px;
+    }
+
+    .remove-compare {
+        top: 10px;
+        right: 10px;
+        width: 28px;
+        height: 28px;
+    }
+
+    .compare-message {
+        top: 75px;
+        right: 12px;
+        left: 12px;
+        max-width: none;
+        text-align: center;
+    }
+
+}
+
+/* ==========================================
+   18. ACCESSIBILITY
+========================================== */
+
+.compare-page button:focus-visible,
+.compare-page a:focus-visible {
+    outline: 3px solid rgba(112, 92, 246, 0.35);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .compare-page *,
+    .compare-page *::before,
+    .compare-page *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
+
+/* =====================================================
+   END OF COMPARE CSS
+===================================================== */

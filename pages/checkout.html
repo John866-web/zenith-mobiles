@@ -1,0 +1,567 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Complete your smartphone order at Zenith Mobiles.">
+    <meta name="theme-color" content="#080B14">
+
+    <title>Checkout | ZENITH MOBILES</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/checkout.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/utilities.css">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="main-header">
+
+        <div class="header-container">
+
+            <a href="../index.html" class="logo">
+
+                <div class="logo-icon">
+                    <i class="fa-solid fa-bolt"></i>
+                </div>
+
+                <div class="logo-text">
+                    <h2>ZENITH<span>.</span></h2>
+                    <small>MOBILES</small>
+                </div>
+
+            </a>
+
+            <nav class="navigation" id="navigation">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="products.html" class="nav-link">Smartphones</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+
+                <a href="wishlist.html" class="header-icon" aria-label="Wishlist">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="action-count" id="wishlistCount">0</span>
+                </a>
+
+                <a href="cart.html" class="header-icon" aria-label="Cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="action-count" id="cartCount">0</span>
+                </a>
+
+                <button class="mobile-menu-btn"
+                    id="mobileMenuBtn"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- CHECKOUT PAGE -->
+    <main class="checkout-page">
+
+        <div class="checkout-container">
+
+            <!-- PAGE HEADING -->
+            <div class="checkout-header">
+
+                <span class="section-tag">
+                    <i class="fa-solid fa-lock"></i>
+                    SECURE CHECKOUT
+                </span>
+
+                <h1>Complete Your Order</h1>
+
+                <p>
+                    Just a few details left before your shopping journey
+                    is complete.
+                </p>
+
+            </div>
+
+
+            <!-- CHECKOUT PROGRESS -->
+            <div class="checkout-progress">
+
+                <div class="progress-step completed">
+                    <span class="progress-number">
+                        <i class="fa-solid fa-check"></i>
+                    </span>
+                    <span>Cart</span>
+                </div>
+
+                <div class="progress-line active"></div>
+
+                <div class="progress-step active">
+                    <span class="progress-number">02</span>
+                    <span>Checkout</span>
+                </div>
+
+                <div class="progress-line"></div>
+
+                <div class="progress-step">
+                    <span class="progress-number">03</span>
+                    <span>Confirmation</span>
+                </div>
+
+            </div>
+
+
+            <!-- CHECKOUT FORM -->
+            <form id="checkoutForm" novalidate>
+
+                <div class="checkout-layout">
+
+                    <!-- LEFT SIDE -->
+                    <div class="checkout-main">
+
+
+                        <!-- CUSTOMER INFORMATION -->
+                        <section class="checkout-card">
+
+                            <div class="checkout-section-heading">
+
+                                <div class="checkout-heading-icon">
+                                    <i class="fa-regular fa-user"></i>
+                                </div>
+
+                                <div>
+                                    <h2>Customer Information</h2>
+                                    <p>Enter your contact details.</p>
+                                </div>
+
+                            </div>
+
+
+                            <div class="checkout-form-grid">
+
+                                <div class="checkout-form-group full-width">
+
+                                    <label for="fullName">
+                                        Full Name
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="fullName"
+                                        name="fullName"
+                                        placeholder="Enter your full name"
+                                        autocomplete="name"
+                                        required>
+
+                                </div>
+
+
+                                <div class="checkout-form-group">
+
+                                    <label for="email">
+                                        Email Address
+                                    </label>
+
+                                    <input
+                                        type="email"
+                                        id="email"
+                                        name="email"
+                                        placeholder="example@email.com"
+                                        autocomplete="email"
+                                        required>
+
+                                </div>
+
+
+                                <div class="checkout-form-group">
+
+                                    <label for="phone">
+                                        Mobile Number
+                                    </label>
+
+                                    <input
+                                        type="tel"
+                                        id="phone"
+                                        name="phone"
+                                        placeholder="10-digit mobile number"
+                                        maxlength="10"
+                                        inputmode="numeric"
+                                        autocomplete="tel"
+                                        required>
+
+                                </div>
+
+                            </div>
+
+                        </section>
+
+
+                        <!-- DELIVERY ADDRESS -->
+                        <section class="checkout-card">
+
+                            <div class="checkout-section-heading">
+
+                                <div class="checkout-heading-icon">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+
+                                <div>
+                                    <h2>Delivery Address</h2>
+                                    <p>Where should we deliver your order?</p>
+                                </div>
+
+                            </div>
+
+
+                            <div class="checkout-form-grid">
+
+                                <div class="checkout-form-group full-width">
+
+                                    <label for="address">
+                                        House Number, Street and Area
+                                    </label>
+
+                                    <textarea
+                                        id="address"
+                                        name="address"
+                                        placeholder="Enter your complete address"
+                                        autocomplete="street-address"
+                                        required></textarea>
+
+                                </div>
+
+
+                                <div class="checkout-form-group">
+
+                                    <label for="city">City</label>
+
+                                    <input
+                                        type="text"
+                                        id="city"
+                                        name="city"
+                                        placeholder="Your city"
+                                        autocomplete="address-level2"
+                                        required>
+
+                                </div>
+
+
+                                <div class="checkout-form-group">
+
+                                    <label for="state">State</label>
+
+                                    <input
+                                        type="text"
+                                        id="state"
+                                        name="state"
+                                        placeholder="Your state"
+                                        autocomplete="address-level1"
+                                        required>
+
+                                </div>
+
+
+                                <div class="checkout-form-group">
+
+                                    <label for="pincode">PIN Code</label>
+
+                                    <input
+                                        type="text"
+                                        id="pincode"
+                                        name="pincode"
+                                        placeholder="6-digit PIN code"
+                                        maxlength="6"
+                                        inputmode="numeric"
+                                        autocomplete="postal-code"
+                                        required>
+
+                                </div>
+
+                            </div>
+
+                        </section>
+
+
+                        <!-- PAYMENT METHOD -->
+                        <section class="checkout-card">
+
+                            <div class="checkout-section-heading">
+
+                                <div class="checkout-heading-icon">
+                                    <i class="fa-regular fa-credit-card"></i>
+                                </div>
+
+                                <div>
+                                    <h2>Payment Method</h2>
+                                    <p>Select your preferred payment option.</p>
+                                </div>
+
+                            </div>
+
+
+                            <div class="payment-options">
+
+                                <label class="payment-option selected">
+
+                                    <input
+                                        type="radio"
+                                        name="paymentMethod"
+                                        value="cod"
+                                        checked>
+
+                                    <div class="payment-option-icon">
+                                        <i class="fa-solid fa-money-bill-wave"></i>
+                                    </div>
+
+                                    <div class="payment-option-content">
+
+                                        <h3>Cash on Delivery</h3>
+
+                                        <p>
+                                            Pay when your order is delivered.
+                                        </p>
+
+                                    </div>
+
+                                </label>
+
+
+                                <label class="payment-option">
+
+                                    <input
+                                        type="radio"
+                                        name="paymentMethod"
+                                        value="online">
+
+                                    <div class="payment-option-icon">
+                                        <i class="fa-solid fa-credit-card"></i>
+                                    </div>
+
+                                    <div class="payment-option-content">
+
+                                        <h3>Online Payment</h3>
+
+                                        <p>
+                                            Demo payment selection.
+                                            No actual payment will be processed.
+                                        </p>
+
+                                    </div>
+
+                                </label>
+
+                            </div>
+
+
+                            <p id="paymentInformation">
+                                Pay when your order is delivered.
+                            </p>
+
+                        </section>
+
+                    </div>
+
+
+                    <!-- RIGHT SIDE: ORDER SUMMARY -->
+                    <aside class="checkout-sidebar">
+
+                        <div class="checkout-summary">
+
+                            <h2>Order Summary</h2>
+
+                            <p class="checkout-summary-subtitle">
+                                Review your purchase details.
+                            </p>
+
+
+                            <div id="checkoutItems">
+
+                                <!-- Products rendered by checkout.js -->
+
+                            </div>
+
+
+                            <div class="checkout-price-breakdown">
+
+                                <div class="checkout-price-row">
+
+                                    <span>Subtotal</span>
+
+                                    <strong id="checkoutSubtotal">
+                                        ₹0
+                                    </strong>
+
+                                </div>
+
+
+                                <div class="checkout-price-row discount">
+
+                                    <span>Discount</span>
+
+                                    <strong id="checkoutDiscount">
+                                        ₹0
+                                    </strong>
+
+                                </div>
+
+
+                                <div class="checkout-price-row delivery">
+
+                                    <span>Delivery</span>
+
+                                    <strong id="checkoutDelivery">
+                                        ₹0
+                                    </strong>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="checkout-total">
+
+                                <span>Total Amount</span>
+
+                                <strong id="checkoutTotal">
+                                    ₹0
+                                </strong>
+
+                            </div>
+
+
+                            <button
+                                type="submit"
+                                id="placeOrderButton">
+
+                                <i class="fa-solid fa-lock"></i>
+                                Place Order
+
+                            </button>
+
+
+                            <div class="checkout-security">
+
+                                <i class="fa-solid fa-shield-halved"></i>
+
+                                <span>
+                                    This is a frontend demonstration.
+                                    Orders are stored in your browser only.
+                                    No real payment is collected.
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </aside>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <div class="footer-grid">
+
+                <div class="footer-brand">
+
+                    <a href="../index.html" class="footer-logo">
+
+                        <span class="footer-logo-icon">
+                            <i class="fa-solid fa-bolt"></i>
+                        </span>
+
+                        <span class="footer-logo-text">
+                            ZENITH<span>.</span>
+                        </span>
+
+                    </a>
+
+                    <p class="footer-brand-description">
+                        Discover technology that moves you forward.
+                        Explore premium smartphones with Zenith Mobiles.
+                    </p>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>Explore</h3>
+
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="products.html">Smartphones</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>Shopping</h3>
+
+                    <ul class="footer-links">
+                        <li><a href="wishlist.html">Wishlist</a></li>
+                        <li><a href="cart.html">Shopping Cart</a></li>
+                        <li><a href="compare.html">Compare</a></li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p class="footer-copyright">
+                    © <span id="currentYear"></span>
+                    ZENITH MOBILES. All rights reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="../js/cart.js"></script>
+    <script src="../js/checkout.js"></script>
+    <script src="../js/script.js"></script>
+    <script src="../js/animations.js"></script>
+
+</body>
+
+</html>

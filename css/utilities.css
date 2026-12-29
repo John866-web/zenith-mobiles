@@ -1,0 +1,535 @@
+
+/* =====================================================
+   ZENITH MOBILES
+   PREMIUM UTILITY STYLESHEET
+   FILE: utilities.css
+===================================================== */
+
+
+/* ==========================================
+   01. SPACING UTILITIES
+========================================== */
+
+.m-0 { margin: 0 !important; }
+.m-auto { margin: auto !important; }
+
+.mt-1 { margin-top: 4px !important; }
+.mt-2 { margin-top: 8px !important; }
+.mt-3 { margin-top: 12px !important; }
+.mt-4 { margin-top: 16px !important; }
+.mt-5 { margin-top: 24px !important; }
+.mt-6 { margin-top: 32px !important; }
+.mt-7 { margin-top: 48px !important; }
+
+.mb-0 { margin-bottom: 0 !important; }
+.mb-1 { margin-bottom: 4px !important; }
+.mb-2 { margin-bottom: 8px !important; }
+.mb-3 { margin-bottom: 12px !important; }
+.mb-4 { margin-bottom: 16px !important; }
+.mb-5 { margin-bottom: 24px !important; }
+.mb-6 { margin-bottom: 32px !important; }
+.mb-7 { margin-bottom: 48px !important; }
+
+.ml-auto { margin-left: auto !important; }
+.mr-auto { margin-right: auto !important; }
+
+.p-0 { padding: 0 !important; }
+.p-1 { padding: 4px !important; }
+.p-2 { padding: 8px !important; }
+.p-3 { padding: 12px !important; }
+.p-4 { padding: 16px !important; }
+.p-5 { padding: 24px !important; }
+.p-6 { padding: 32px !important; }
+
+.px-2 { padding-left: 8px !important; padding-right: 8px !important; }
+.px-3 { padding-left: 12px !important; padding-right: 12px !important; }
+.px-4 { padding-left: 16px !important; padding-right: 16px !important; }
+.px-5 { padding-left: 24px !important; padding-right: 24px !important; }
+
+.py-2 { padding-top: 8px !important; padding-bottom: 8px !important; }
+.py-3 { padding-top: 12px !important; padding-bottom: 12px !important; }
+.py-4 { padding-top: 16px !important; padding-bottom: 16px !important; }
+.py-5 { padding-top: 24px !important; padding-bottom: 24px !important; }
+
+
+/* ==========================================
+   02. DISPLAY UTILITIES
+========================================== */
+
+.d-none { display: none !important; }
+.d-block { display: block !important; }
+.d-inline { display: inline !important; }
+.d-inline-block { display: inline-block !important; }
+.d-flex { display: flex !important; }
+.d-grid { display: grid !important; }
+
+
+/* ==========================================
+   03. FLEXBOX UTILITIES
+========================================== */
+
+.flex-row { flex-direction: row !important; }
+.flex-column { flex-direction: column !important; }
+.flex-wrap { flex-wrap: wrap !important; }
+.flex-nowrap { flex-wrap: nowrap !important; }
+
+.align-center { align-items: center !important; }
+.align-start { align-items: flex-start !important; }
+.align-end { align-items: flex-end !important; }
+.align-stretch { align-items: stretch !important; }
+
+.justify-center { justify-content: center !important; }
+.justify-between { justify-content: space-between !important; }
+.justify-around { justify-content: space-around !important; }
+.justify-end { justify-content: flex-end !important; }
+.justify-start { justify-content: flex-start !important; }
+
+.flex-1 { flex: 1 1 0% !important; }
+.flex-auto { flex: 1 1 auto !important; }
+.flex-shrink-0 { flex-shrink: 0 !important; }
+
+.gap-1 { gap: 4px !important; }
+.gap-2 { gap: 8px !important; }
+.gap-3 { gap: 12px !important; }
+.gap-4 { gap: 16px !important; }
+.gap-5 { gap: 24px !important; }
+.gap-6 { gap: 32px !important; }
+
+
+/* ==========================================
+   04. GRID UTILITIES
+========================================== */
+
+.grid-2 {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grid-3 {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.grid-4 {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.grid-auto {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+}
+
+.grid-center {
+    place-items: center !important;
+}
+
+
+/* ==========================================
+   05. TYPOGRAPHY UTILITIES
+========================================== */
+
+.text-left { text-align: left !important; }
+.text-center { text-align: center !important; }
+.text-right { text-align: right !important; }
+
+.text-xs { font-size: 11px !important; }
+.text-sm { font-size: 13px !important; }
+.text-base { font-size: 15px !important; }
+.text-lg { font-size: 18px !important; }
+.text-xl { font-size: 22px !important; }
+.text-2xl { font-size: 28px !important; }
+.text-3xl { font-size: 36px !important; }
+
+.font-normal { font-weight: 400 !important; }
+.font-medium { font-weight: 500 !important; }
+.font-semibold { font-weight: 600 !important; }
+.font-bold { font-weight: 700 !important; }
+.font-extrabold { font-weight: 800 !important; }
+
+.uppercase { text-transform: uppercase !important; }
+.lowercase { text-transform: lowercase !important; }
+.capitalize { text-transform: capitalize !important; }
+
+.text-nowrap { white-space: nowrap !important; }
+.text-wrap { white-space: normal !important; }
+
+/* Standard + WebKit line clamp compatibility */
+
+.line-clamp-1,
+.line-clamp-2,
+.line-clamp-3 {
+    display: -webkit-box !important;
+    -webkit-box-orient: vertical;
+    overflow: hidden !important;
+}
+
+.line-clamp-1 {
+    -webkit-line-clamp: 1;
+    line-clamp: 1;
+}
+
+.line-clamp-2 {
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+}
+
+.line-clamp-3 {
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+}
+
+
+/* ==========================================
+   06. COLOR UTILITIES
+========================================== */
+
+.text-primary { color: var(--primary, #2563eb) !important; }
+.text-dark { color: #111827 !important; }
+.text-light { color: #ffffff !important; }
+.text-muted { color: #737b8c !important; }
+.text-success { color: #16a34a !important; }
+.text-danger { color: #dc2626 !important; }
+.text-warning { color: #d97706 !important; }
+
+.bg-primary { background-color: var(--primary, #2563eb) !important; }
+.bg-dark { background-color: #111827 !important; }
+.bg-light { background-color: #ffffff !important; }
+.bg-soft { background-color: #f5f7fb !important; }
+.bg-success { background-color: #dcfce7 !important; }
+.bg-danger { background-color: #fee2e2 !important; }
+
+
+/* ==========================================
+   07. WIDTH & HEIGHT UTILITIES
+========================================== */
+
+.w-100 { width: 100% !important; }
+.w-75 { width: 75% !important; }
+.w-50 { width: 50% !important; }
+.w-auto { width: auto !important; }
+
+.h-100 { height: 100% !important; }
+.h-auto { height: auto !important; }
+
+.min-h-screen { min-height: 100vh !important; }
+.max-w-full { max-width: 100% !important; }
+
+.container-sm {
+    width: min(100% - 32px, 640px);
+    margin-inline: auto;
+}
+
+.container-md {
+    width: min(100% - 32px, 960px);
+    margin-inline: auto;
+}
+
+.container-lg {
+    width: min(100% - 40px, 1200px);
+    margin-inline: auto;
+}
+
+
+/* ==========================================
+   08. BORDER & RADIUS UTILITIES
+========================================== */
+
+.border-none { border: none !important; }
+.border { border: 1px solid #e5e7eb !important; }
+
+.rounded-sm { border-radius: 6px !important; }
+.rounded { border-radius: 10px !important; }
+.rounded-lg { border-radius: 16px !important; }
+.rounded-xl { border-radius: 24px !important; }
+.rounded-full { border-radius: 999px !important; }
+
+
+/* ==========================================
+   09. SHADOW UTILITIES
+========================================== */
+
+.shadow-none { box-shadow: none !important; }
+
+.shadow-sm {
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05) !important;
+}
+
+.shadow {
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08) !important;
+}
+
+.shadow-lg {
+    box-shadow: 0 16px 40px rgba(15, 23, 42, 0.12) !important;
+}
+
+
+/* ==========================================
+   10. POSITION UTILITIES
+========================================== */
+
+.position-relative { position: relative !important; }
+.position-absolute { position: absolute !important; }
+.position-fixed { position: fixed !important; }
+.position-sticky { position: sticky !important; }
+
+.top-0 { top: 0 !important; }
+.right-0 { right: 0 !important; }
+.bottom-0 { bottom: 0 !important; }
+.left-0 { left: 0 !important; }
+
+.z-1 { z-index: 1 !important; }
+.z-10 { z-index: 10 !important; }
+.z-50 { z-index: 50 !important; }
+
+
+/* ==========================================
+   11. OVERFLOW UTILITIES
+========================================== */
+
+.overflow-hidden { overflow: hidden !important; }
+.overflow-auto { overflow: auto !important; }
+.overflow-scroll { overflow: scroll !important; }
+.overflow-x-auto { overflow-x: auto !important; }
+.overflow-y-auto { overflow-y: auto !important; }
+
+
+/* ==========================================
+   12. INTERACTION UTILITIES
+========================================== */
+
+.cursor-pointer { cursor: pointer !important; }
+.cursor-default { cursor: default !important; }
+
+.pointer-events-none { pointer-events: none !important; }
+.pointer-events-auto { pointer-events: auto !important; }
+
+.select-none { user-select: none !important; }
+
+.transition {
+    transition: all 0.25s ease !important;
+}
+
+.transition-fast {
+    transition: all 0.15s ease !important;
+}
+
+.transition-slow {
+    transition: all 0.4s ease !important;
+}
+
+
+/* ==========================================
+   13. VISIBILITY UTILITIES
+========================================== */
+
+.visible { visibility: visible !important; }
+.invisible { visibility: hidden !important; }
+
+.opacity-0 { opacity: 0 !important; }
+.opacity-50 { opacity: 0.5 !important; }
+.opacity-75 { opacity: 0.75 !important; }
+.opacity-100 { opacity: 1 !important; }
+
+
+/* ==========================================
+   14. RESPONSIVE UTILITIES
+========================================== */
+
+/* Tablets */
+
+@media (max-width: 992px) {
+
+    .tablet-hidden {
+        display: none !important;
+    }
+
+    .tablet-block {
+        display: block !important;
+    }
+
+    .tablet-flex {
+        display: flex !important;
+    }
+
+    .tablet-column {
+        flex-direction: column !important;
+    }
+
+    .tablet-grid-2 {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+
+    .tablet-center {
+        text-align: center !important;
+    }
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .mobile-hidden {
+        display: none !important;
+    }
+
+    .mobile-block {
+        display: block !important;
+    }
+
+    .mobile-flex {
+        display: flex !important;
+    }
+
+    .mobile-column {
+        flex-direction: column !important;
+    }
+
+    .mobile-center {
+        text-align: center !important;
+    }
+
+    .mobile-full {
+        width: 100% !important;
+    }
+
+    .mobile-grid-1 {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+    }
+
+    .mobile-grid-2 {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+
+    .mobile-gap-2 {
+        gap: 8px !important;
+    }
+
+    .mobile-gap-3 {
+        gap: 12px !important;
+    }
+
+    .mobile-p-3 {
+        padding: 12px !important;
+    }
+
+    .mobile-text-center {
+        text-align: center !important;
+    }
+}
+
+
+/* Small Mobile */
+
+@media (max-width: 480px) {
+
+    .small-mobile-hidden {
+        display: none !important;
+    }
+
+    .small-mobile-center {
+        text-align: center !important;
+    }
+
+    .small-mobile-full {
+        width: 100% !important;
+    }
+
+    .small-mobile-grid-1 {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+    }
+
+    .small-mobile-column {
+        flex-direction: column !important;
+    }
+
+    .small-mobile-gap-2 {
+        gap: 8px !important;
+    }
+}
+
+
+/* ==========================================
+   15. ACCESSIBILITY UTILITIES
+========================================== */
+
+.sr-only {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    padding: 0 !important;
+    margin: -1px !important;
+    overflow: hidden !important;
+    clip: rect(0, 0, 0, 0) !important;
+    clip-path: inset(50%) !important;
+    white-space: nowrap !important;
+    border: 0 !important;
+}
+
+.focus-ring:focus-visible {
+    outline: 3px solid rgba(37, 99, 235, 0.45);
+    outline-offset: 3px;
+}
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 16px;
+    z-index: 9999;
+    padding: 12px 18px;
+    color: #ffffff;
+    background: #151923;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.skip-link:focus {
+    top: 16px;
+}
+
+
+/* ==========================================
+   16. REDUCED MOTION SUPPORT
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* BACK TO TOP BUTTON FIX */
+
+.back-to-top {
+    width: auto;
+    min-width: 140px;
+    min-height: 50px;
+    padding: 12px 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    white-space: nowrap;
+    flex-direction: row;
+}
+
+.back-to-top span {
+    white-space: nowrap;
+}
+
+.back-to-top i {
+    flex-shrink: 0;
+}

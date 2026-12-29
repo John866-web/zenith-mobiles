@@ -1,0 +1,410 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Compare smartphones side by side at Zenith Mobiles. Find the perfect smartphone by comparing specifications.">
+
+    <meta name="theme-color" content="#080d19">
+
+    <title>Compare Smartphones | Zenith Mobiles</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="../assets/images/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/utilities.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/products.css">
+    <link rel="stylesheet" href="../css/compare.css">
+
+</head>
+
+<body>
+
+    <!-- ==========================================
+         NAVIGATION
+    =========================================== -->
+
+    <header class="site-header">
+
+        <nav class="navbar">
+
+            <div class="container navbar-container">
+
+                <a href="../index.html" class="logo">
+
+                    <span class="logo-icon">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                    </span>
+
+                    <span class="logo-text">
+                        ZENITH<span>MOBILES</span>
+                    </span>
+
+                </a>
+
+                <button
+                    class="menu-toggle"
+                    id="menuToggle"
+                    type="button"
+                    aria-label="Toggle navigation"
+                    aria-controls="mainNavigation"
+                    aria-expanded="false">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+                <div class="nav-links" id="mainNavigation">
+
+                    <a href="../index.html">Home</a>
+
+                    <a href="products.html">Smartphones</a>
+
+                    <a href="about.html">About</a>
+
+                    <a href="contact.html">Contact</a>
+
+                </div>
+
+                <div class="nav-actions">
+
+                    <a
+                        href="products.html"
+                        class="nav-icon"
+                        aria-label="Explore products">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                    </a>
+
+                    <a
+                        href="wishlist.html"
+                        class="nav-icon"
+                        aria-label="Wishlist">
+
+                        <i class="fa-regular fa-heart"></i>
+
+                        <span
+                            class="wishlist-count"
+                            id="wishlistCount">0</span>
+
+                    </a>
+
+                    <a
+                        href="cart.html"
+                        class="nav-icon"
+                        aria-label="Shopping cart">
+
+                        <i class="fa-solid fa-bag-shopping"></i>
+
+                        <span
+                            class="cart-count"
+                            id="cartCount">0</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ==========================================
+         MAIN CONTENT
+    =========================================== -->
+
+    <main>
+
+        <section class="compare-page">
+
+            <div class="compare-container">
+
+                <!-- Breadcrumb -->
+
+                <nav class="compare-breadcrumb" aria-label="Breadcrumb">
+
+                    <a href="../index.html">Home</a>
+
+                    <i class="fa-solid fa-chevron-right"
+                        aria-hidden="true"></i>
+
+                    <span aria-current="page">
+                        Compare Smartphones
+                    </span>
+
+                </nav>
+
+
+                <!-- Comparison Header -->
+
+                <div class="compare-header">
+
+                    <div class="compare-heading-content">
+
+                        <span class="section-label">
+
+                            <i class="fa-solid fa-scale-balanced"
+                                aria-hidden="true"></i>
+
+                            SMART COMPARISON
+
+                        </span>
+
+                        <h1>
+                            Compare <span>Smartphones</span>
+                        </h1>
+
+                        <p>
+                            Find the perfect smartphone by comparing
+                            specifications side by side.
+                            Make a smarter buying decision.
+                        </p>
+
+                    </div>
+
+
+                    <!-- Compare Actions -->
+
+                    <div class="compare-actions">
+
+                        <div class="compare-selection">
+
+                            <span class="compare-selection-icon">
+
+                                <i class="fa-solid fa-mobile-screen"
+                                    aria-hidden="true"></i>
+
+                            </span>
+
+                            <div>
+
+                                <span>Selected Devices</span>
+
+                                <strong>
+                                    <span id="compareCount">0</span>/3
+                                </strong>
+
+                            </div>
+
+                        </div>
+
+                        <button
+                            id="clearCompare"
+                            class="compare-clear-btn"
+                            type="button"
+                            disabled>
+
+                            <i class="fa-regular fa-trash-can"
+                                aria-hidden="true"></i>
+
+                            Clear All
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Comparison Information -->
+
+                <div class="compare-info">
+
+                    <div class="compare-info-icon">
+
+                        <i class="fa-solid fa-lightbulb"
+                            aria-hidden="true"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3>Make the Right Choice</h3>
+
+                        <p>
+                            Compare up to three smartphones to understand
+                            their key differences and features.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Comparison Message -->
+
+                <div
+                    id="compareMessage"
+                    class="compare-message"
+                    role="status"
+                    aria-live="polite">
+                </div>
+
+
+                <!-- Comparison Products -->
+
+                <div
+                    id="compareProducts"
+                    class="compare-products-container"
+                    aria-live="polite">
+                </div>
+
+
+                <!-- Explore More -->
+
+                <div class="compare-footer-action">
+
+                    <div>
+
+                        <h3>Looking for more smartphones?</h3>
+
+                        <p>
+                            Discover our latest smartphone collection.
+                        </p>
+
+                    </div>
+
+                    <a
+                        href="products.html"
+                        class="compare-explore-btn">
+
+                        Explore Smartphones
+
+                        <i class="fa-solid fa-arrow-right"
+                            aria-hidden="true"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==========================================
+         FOOTER
+    =========================================== -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-container">
+
+            <div class="footer-brand">
+
+                <a href="../index.html" class="logo">
+
+                    <span class="logo-icon">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                    </span>
+
+                    <span class="logo-text">
+                        ZENITH<span>MOBILES</span>
+                    </span>
+
+                </a>
+
+                <p>
+                    Discover the next generation of smartphones
+                    with Zenith Mobiles.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="../index.html">Home</a>
+
+                <a href="products.html">Smartphones</a>
+
+                <a href="about.html">About Us</a>
+
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>My Account</h3>
+
+                <a href="wishlist.html">My Wishlist</a>
+
+                <a href="cart.html">Shopping Cart</a>
+
+                <a href="compare.html">Compare Products</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; <span id="currentYear"></span>
+                Zenith Mobiles. All rights reserved.
+            </p>
+
+            <p>
+                Designed for a smarter mobile experience.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ==========================================
+         JAVASCRIPT
+    =========================================== -->
+
+    <!-- Cart -->
+    <script src="../js/cart.js"></script>
+
+    <!-- Wishlist -->
+    <script src="../js/wishlist.js"></script>
+
+    <!-- Compare -->
+    <script src="../js/compare.js"></script>
+
+    <!-- Animations -->
+    <script src="../js/animations.js"></script>
+
+    <!-- Main Application -->
+    <script src="../js/script.js"></script>
+
+</body>
+
+</html>

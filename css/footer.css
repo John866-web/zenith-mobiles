@@ -1,0 +1,585 @@
+
+/* =====================================================
+   ZENITH MOBILES
+   PREMIUM FOOTER DESIGN
+   FILE: footer.css
+===================================================== */
+
+
+/* =====================================================
+   01. FOOTER VARIABLES
+===================================================== */
+
+:root {
+    --footer-bg: #10131d;
+    --footer-surface: #191d29;
+    --footer-accent: #8278ff;
+    --footer-text: #f4f5fa;
+    --footer-muted: #9299aa;
+    --footer-border: rgba(255, 255, 255, 0.09);
+}
+
+
+/* =====================================================
+   02. MAIN FOOTER
+===================================================== */
+
+.site-footer {
+    position: relative;
+    overflow: hidden;
+    padding: 75px 0 0;
+    color: var(--footer-text);
+    background: var(--footer-bg);
+}
+
+.site-footer::before {
+    position: absolute;
+    top: -180px;
+    right: -140px;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(
+        circle,
+        rgba(99, 91, 255, 0.13),
+        transparent 70%
+    );
+    content: "";
+    pointer-events: none;
+}
+
+.footer-container {
+    position: relative;
+    width: min(1200px, 92%);
+    margin: 0 auto;
+}
+
+
+/* =====================================================
+   03. FOOTER TOP GRID
+===================================================== */
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+    gap: 45px;
+    padding-bottom: 55px;
+}
+
+
+/* =====================================================
+   04. BRAND INFORMATION
+===================================================== */
+
+.footer-brand {
+    max-width: 320px;
+}
+
+.footer-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    margin-bottom: 22px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.footer-logo-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    color: #ffffff;
+    background: linear-gradient(
+        135deg,
+        #8278ff,
+        #5146dc
+    );
+    border-radius: 13px;
+}
+
+.footer-logo-icon svg {
+    width: 22px;
+    height: 22px;
+}
+
+.footer-logo-text {
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: 1.2px;
+}
+
+.footer-logo-text span {
+    color: var(--footer-accent);
+}
+
+.footer-brand-description {
+    margin: 0;
+    color: var(--footer-muted);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+
+/* =====================================================
+   05. FOOTER SOCIAL LINKS
+===================================================== */
+
+.footer-socials {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 23px;
+}
+
+.footer-socials a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 37px;
+    height: 37px;
+    color: #ffffff;
+    background: var(--footer-surface);
+    border: 1px solid var(--footer-border);
+    border-radius: 10px;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.footer-socials a:hover {
+    color: #ffffff;
+    background: var(--footer-accent);
+    border-color: var(--footer-accent);
+    transform: translateY(-4px);
+}
+
+.footer-socials svg {
+    width: 16px;
+    height: 16px;
+}
+
+
+/* =====================================================
+   06. FOOTER COLUMN
+===================================================== */
+
+.footer-column h3 {
+    position: relative;
+    margin: 5px 0 25px;
+    padding-bottom: 13px;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 850;
+}
+
+.footer-column h3::after {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 32px;
+    height: 2px;
+    background: var(--footer-accent);
+    border-radius: 5px;
+    content: "";
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.footer-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    width: fit-content;
+    color: var(--footer-muted);
+    font-size: 12px;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+    transform: translateX(5px);
+}
+
+.footer-links a::before {
+    width: 5px;
+    height: 5px;
+    background: #656b7b;
+    border-radius: 50%;
+    content: "";
+    transition: background 0.25s ease;
+}
+
+.footer-links a:hover::before {
+    background: var(--footer-accent);
+}
+
+
+/* =====================================================
+   07. CONTACT INFORMATION
+===================================================== */
+
+.footer-contact-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.footer-contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.footer-contact-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    color: var(--footer-accent);
+    background: rgba(130, 120, 255, 0.12);
+    border-radius: 9px;
+}
+
+.footer-contact-icon svg {
+    width: 16px;
+    height: 16px;
+}
+
+.footer-contact-item p {
+    margin: 0;
+    color: var(--footer-muted);
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.footer-contact-item a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-contact-item a:hover {
+    color: #ffffff;
+}
+
+
+/* =====================================================
+   08. NEWSLETTER SECTION
+===================================================== */
+
+.footer-newsletter {
+    padding: 30px;
+    margin-bottom: 35px;
+    background: linear-gradient(
+        120deg,
+        #1c2030,
+        #191c2b
+    );
+    border: 1px solid var(--footer-border);
+    border-radius: 18px;
+}
+
+.footer-newsletter-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer-newsletter-text {
+    max-width: 420px;
+}
+
+.footer-newsletter-text h3 {
+    margin: 0 0 9px;
+    color: #ffffff;
+    font-size: 19px;
+    font-weight: 850;
+}
+
+.footer-newsletter-text p {
+    margin: 0;
+    color: var(--footer-muted);
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.footer-newsletter-form {
+    display: flex;
+    width: min(420px, 100%);
+    padding: 5px;
+    background: #ffffff;
+    border-radius: 11px;
+}
+
+.footer-newsletter-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 0 13px;
+    color: #222938;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.footer-newsletter-form input::placeholder {
+    color: #a3a8b3;
+}
+
+.footer-newsletter-form button {
+    min-height: 42px;
+    padding: 0 19px;
+    color: #ffffff;
+    background: var(--footer-accent);
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: background 0.25s ease;
+}
+
+.footer-newsletter-form button:hover {
+    background: #5146dc;
+}
+
+
+/* =====================================================
+   09. FOOTER TRUST STRIP
+===================================================== */
+
+.footer-trust-strip {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 25px 0;
+    border-top: 1px solid var(--footer-border);
+    border-bottom: 1px solid var(--footer-border);
+}
+
+.footer-trust-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+}
+
+.footer-trust-item svg {
+    width: 23px;
+    height: 23px;
+    flex-shrink: 0;
+    color: var(--footer-accent);
+}
+
+.footer-trust-item strong {
+    display: block;
+    margin-bottom: 4px;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.footer-trust-item span {
+    display: block;
+    color: var(--footer-muted);
+    font-size: 9px;
+}
+
+
+/* =====================================================
+   10. FOOTER BOTTOM
+===================================================== */
+
+.footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 24px 0;
+}
+
+.footer-copyright {
+    margin: 0;
+    color: var(--footer-muted);
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.footer-copyright strong {
+    color: #ffffff;
+    font-weight: 800;
+}
+
+.footer-bottom-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-bottom-links a {
+    color: var(--footer-muted);
+    font-size: 10px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-bottom-links a:hover {
+    color: #ffffff;
+}
+
+
+/* =====================================================
+   11. FOOTER DIVIDER
+===================================================== */
+
+.footer-divider {
+    width: 100%;
+    height: 1px;
+    background: var(--footer-border);
+}
+
+
+/* =====================================================
+   12. TABLET RESPONSIVE
+===================================================== */
+
+@media (max-width: 1000px) {
+
+    .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 40px;
+    }
+
+    .footer-brand {
+        max-width: 100%;
+    }
+
+    .footer-newsletter-content {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .footer-newsletter-form {
+        width: 100%;
+    }
+
+}
+
+
+/* =====================================================
+   13. MOBILE RESPONSIVE
+===================================================== */
+
+@media (max-width: 600px) {
+
+    .site-footer {
+        padding-top: 50px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px 20px;
+        padding-bottom: 40px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-column h3 {
+        font-size: 12px;
+    }
+
+    .footer-links {
+        gap: 13px;
+    }
+
+    .footer-links a {
+        font-size: 11px;
+    }
+
+    .footer-newsletter {
+        padding: 22px 16px;
+    }
+
+    .footer-newsletter-text h3 {
+        font-size: 17px;
+    }
+
+    .footer-newsletter-form {
+        flex-direction: column;
+        gap: 8px;
+        padding: 8px;
+    }
+
+    .footer-newsletter-form input {
+        min-height: 42px;
+    }
+
+    .footer-newsletter-form button {
+        width: 100%;
+    }
+
+    .footer-trust-strip {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .footer-trust-item {
+        justify-content: flex-start;
+    }
+
+    .footer-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .footer-bottom-links {
+        gap: 13px;
+    }
+
+}
+
+
+/* =====================================================
+   14. SMALL MOBILE
+===================================================== */
+
+@media (max-width: 360px) {
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+    .footer-logo-text {
+        font-size: 18px;
+    }
+
+}
+
+
+/* =====================================================
+   END OF FOOTER CSS
+===================================================== */

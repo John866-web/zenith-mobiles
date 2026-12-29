@@ -1,0 +1,374 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Explore your saved smartphones at Zenith Mobiles. Manage your favourite smartphones in one place.">
+
+    <meta name="theme-color" content="#080d19">
+
+    <title>My Wishlist | Zenith Mobiles</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="../assets/images/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="stylesheet" href="../css/components.css">
+
+    <link rel="stylesheet" href="../css/utilities.css">
+
+    <link rel="stylesheet" href="../css/animations.css">
+
+    <link rel="stylesheet" href="../css/responsive.css">
+
+    <link rel="stylesheet" href="../css/products.css">
+
+    <link rel="stylesheet" href="../css/wishlist.css">
+
+</head>
+
+<body>
+
+    <!-- ==========================================
+         NAVIGATION
+    =========================================== -->
+
+    <header class="site-header">
+
+        <nav class="navbar">
+
+            <div class="container navbar-container">
+
+                <a href="../index.html" class="logo">
+                    <span class="logo-icon">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                    </span>
+
+                    <span class="logo-text">
+                        ZENITH<span>MOBILES</span>
+                    </span>
+                </a>
+
+                <button
+                    class="menu-toggle"
+                    id="menuToggle"
+                    type="button"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+                <div class="nav-links" id="mainNavigation">
+
+                    <a href="../index.html">
+                        Home
+                    </a>
+
+                    <a href="products.html">
+                        Smartphones
+                    </a>
+
+                    <a href="about.html">
+                        About
+                    </a>
+
+                    <a href="contact.html">
+                        Contact
+                    </a>
+
+                </div>
+
+                <div class="nav-actions">
+
+                    <a href="products.html" class="nav-icon" aria-label="Explore products">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </a>
+
+                    <a href="wishlist.html"
+                        class="nav-icon active"
+                        aria-label="Wishlist">
+
+                        <i class="fa-regular fa-heart"></i>
+
+                        <span
+                            class="wishlist-count"
+                            id="wishlistCount">0</span>
+
+                    </a>
+
+                    <a href="cart.html" class="nav-icon" aria-label="Shopping cart">
+
+                        <i class="fa-solid fa-bag-shopping"></i>
+
+                        <span
+                            class="cart-count"
+                            id="cartCount">0</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ==========================================
+         WISHLIST HERO
+    =========================================== -->
+
+    <main>
+
+        <section class="wishlist-page">
+
+            <div class="wishlist-container">
+
+                <!-- Breadcrumb -->
+
+                <div class="wishlist-breadcrumb">
+
+                    <a href="../index.html">
+                        Home
+                    </a>
+
+                    <i class="fa-solid fa-chevron-right"></i>
+
+                    <span>My Wishlist</span>
+
+                </div>
+
+
+                <!-- Wishlist Header -->
+
+                <div class="wishlist-header">
+
+                    <div class="wishlist-heading-content">
+
+                        <span class="wishlist-eyebrow">
+                            <i class="fa-regular fa-heart"></i>
+                            YOUR PERSONAL COLLECTION
+                        </span>
+
+                        <h1 id="wishlistHeading">
+                            My Wishlist
+                        </h1>
+
+                        <p>
+                            Your favourite smartphones, all in one place.
+                            Keep the devices you love close.
+                        </p>
+
+                    </div>
+
+                    <button
+                        id="clearWishlist"
+                        class="wishlist-clear-btn"
+                        type="button">
+
+                        <i class="fa-regular fa-trash-can"></i>
+
+                        Clear Wishlist
+
+                    </button>
+
+                </div>
+
+
+                <!-- Wishlist Information -->
+
+                <div class="wishlist-info">
+
+                    <div class="wishlist-info-left">
+
+                        <span class="wishlist-info-icon">
+                            <i class="fa-solid fa-heart"></i>
+                        </span>
+
+                        <div>
+
+                            <h3>Your Saved Collection</h3>
+
+                            <p>
+                                Products you've saved for later.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <a href="products.html" class="wishlist-explore-link">
+
+                        Explore More
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+
+                <!-- Wishlist Products -->
+
+                <div
+                    id="wishlistGrid"
+                    class="products-grid wishlist-grid">
+                </div>
+
+
+                <!-- Empty Wishlist -->
+
+                <div id="emptyWishlist" hidden>
+
+                    <div class="empty-wishlist-content">
+
+                        <div class="empty-wishlist-icon">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </div>
+
+                        <span class="empty-wishlist-label">
+                            NOTHING SAVED YET
+                        </span>
+
+                        <h2>
+                            Your wishlist is empty
+                        </h2>
+
+                        <p>
+                            Save your favourite smartphones and find them
+                            here whenever you need them.
+                        </p>
+
+                        <a href="products.html" class="wishlist-shop-btn">
+
+                            <i class="fa-solid fa-mobile-screen-button"></i>
+
+                            Explore Smartphones
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==========================================
+         FOOTER
+    =========================================== -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-container">
+
+            <div class="footer-brand">
+
+                <a href="../index.html" class="logo">
+
+                    <span class="logo-icon">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                    </span>
+
+                    <span class="logo-text">
+                        ZENITH<span>MOBILES</span>
+                    </span>
+
+                </a>
+
+                <p>
+                    Discover the next generation of smartphones
+                    with Zenith Mobiles.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="../index.html">Home</a>
+
+                <a href="products.html">Smartphones</a>
+
+                <a href="about.html">About Us</a>
+
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>My Account</h3>
+
+                <a href="wishlist.html">My Wishlist</a>
+
+                <a href="cart.html">Shopping Cart</a>
+
+                <a href="products.html">Explore Products</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; <span id="currentYear"></span>
+                Zenith Mobiles. All rights reserved.
+            </p>
+
+            <p>
+                Designed for a smarter mobile experience.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ==========================================
+         JAVASCRIPT
+    =========================================== -->
+
+    <script src="../js/cart.js"></script>
+
+    <script src="../js/wishlist.js"></script>
+
+    <script src="../js/animations.js"></script>
+
+    <script src="../js/script.js"></script>
+
+</body>
+
+</html>

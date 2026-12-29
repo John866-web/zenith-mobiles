@@ -1,0 +1,992 @@
+
+ /* =====================================================
+    ZENITH MOBILES
+    PREMIUM WEBSITE ANIMATIONS
+    FILE: animations.css
+ ===================================================== */
+
+
+/* ==========================================
+   01. ANIMATION KEYFRAMES
+========================================== */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes heroReveal {
+    from {
+        opacity: 0;
+        transform: translateY(35px) scale(0.94);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes phoneEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(60px) scale(0.85) rotate(8deg);
+        filter: blur(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1) rotate(0);
+        filter: blur(0);
+    }
+}
+
+@keyframes phoneFloating {
+    0%, 100% {
+        transform: translateY(0) rotate(0);
+    }
+
+    25% {
+        transform: translateY(-12px) rotate(1deg);
+    }
+
+    50% {
+        transform: translateY(-20px) rotate(0);
+    }
+
+    75% {
+        transform: translateY(-10px) rotate(-1deg);
+    }
+}
+
+@keyframes orbitPulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 0.5;
+    }
+
+    50% {
+        transform: scale(1.06);
+        opacity: 1;
+    }
+}
+
+@keyframes orbitRotate {
+    from {
+        transform: rotate(0);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes floatingCard {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes productAppear {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes badgeAppear {
+    from {
+        opacity: 0;
+        transform: translateX(-15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes buttonPulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.04);
+    }
+}
+
+@keyframes heartBeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    25% {
+        transform: scale(1.3);
+    }
+
+    50% {
+        transform: scale(0.9);
+    }
+
+    75% {
+        transform: scale(1.2);
+    }
+}
+
+@keyframes backgroundGlow {
+    from {
+        opacity: 0.4;
+        transform: translate(0, 0) scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: translate(-40px, 25px) scale(1.15);
+    }
+}
+
+@keyframes imageGlow {
+    from {
+        opacity: 0.5;
+        transform: scale(0.85);
+    }
+
+    to {
+        opacity: 0.9;
+        transform: scale(1.15);
+    }
+}
+
+@keyframes promoPhoneFloat {
+    0%, 100% {
+        transform: rotate(-8deg) translateY(0);
+    }
+
+    50% {
+        transform: rotate(-4deg) translateY(-15px);
+    }
+}
+
+@keyframes promoCirclePulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 0.5;
+    }
+
+    50% {
+        transform: scale(1.12);
+        opacity: 1;
+    }
+}
+
+@keyframes promoGlow {
+    from {
+        transform: translateX(-30px);
+        opacity: 0.1;
+    }
+
+    to {
+        transform: translateX(30px);
+        opacity: 0.35;
+    }
+}
+
+@keyframes newsletterEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes toastSlideIn {
+    from {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes toastSlideOut {
+    to {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+}
+
+@keyframes scrollIndicator {
+    from {
+        left: -100%;
+    }
+
+    to {
+        left: 100%;
+    }
+}
+
+
+/* ==========================================
+   02. HERO ENTRANCE ANIMATIONS
+========================================== */
+
+.hero-eyebrow {
+    animation: fadeInUp 0.8s ease both;
+}
+
+.hero-title {
+    animation: fadeInUp 1s ease 0.15s both;
+}
+
+.hero-description {
+    animation: fadeInUp 1s ease 0.3s both;
+}
+
+.hero-buttons {
+    animation: fadeInUp 1s ease 0.45s both;
+}
+
+.hero-stats {
+    animation: fadeInUp 1s ease 0.6s both;
+}
+
+.hero-visual {
+    animation: heroReveal 1.2s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.hero-vertical-text {
+    animation: fadeIn 1.5s ease 1s both;
+}
+
+
+/* ==========================================
+   03. HERO PHONE ANIMATION
+========================================== */
+
+.hero-phone-image {
+    animation:
+        phoneEntrance 1.3s ease both,
+        phoneFloating 5s ease-in-out 1.3s infinite;
+
+    transform-origin: center center;
+}
+
+
+/* ==========================================
+   04. HERO ORBIT ANIMATION
+========================================== */
+
+.hero-orbit {
+    animation: orbitPulse 6s ease-in-out infinite;
+}
+
+.orbit-one {
+    animation-delay: 0s;
+}
+
+.orbit-two {
+    animation: orbitRotate 35s linear infinite;
+}
+
+
+/* ==========================================
+   05. HERO BACKGROUND GLOW
+========================================== */
+
+.hero-background-glow {
+    animation: backgroundGlow 8s ease-in-out infinite alternate;
+}
+
+.hero-image-glow {
+    animation: imageGlow 5s ease-in-out infinite alternate;
+}
+
+
+/* ==========================================
+   06. FLOATING INFORMATION CARDS
+========================================== */
+
+.hero-floating-label {
+    animation: floatingCard 4s ease-in-out infinite;
+}
+
+.label-top {
+    animation-delay: 0.3s;
+}
+
+.label-bottom {
+    animation-delay: 1.2s;
+}
+
+
+/* ==========================================
+   07. BUTTON ANIMATIONS
+========================================== */
+
+.primary-btn,
+.secondary-btn,
+.outline-btn,
+.promo-btn,
+.header-cta {
+    position: relative;
+    overflow: hidden;
+}
+
+.primary-btn::before,
+.promo-btn::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: -120%;
+
+    width: 70%;
+    height: 100%;
+
+    background: linear-gradient(
+        110deg,
+        transparent,
+        rgba(255, 255, 255, 0.22),
+        transparent
+    );
+
+    transform: skewX(-20deg);
+
+    transition: left 0.7s ease;
+
+    pointer-events: none;
+}
+
+.primary-btn:hover::before,
+.promo-btn:hover::before {
+    left: 150%;
+}
+
+.header-cta:hover,
+.add-cart-btn:hover {
+    animation: buttonPulse 0.5s ease;
+}
+
+
+/* ==========================================
+   08. BRAND CARD ANIMATIONS
+========================================== */
+
+.brand-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.brand-card::before {
+    content: "";
+
+    position: absolute;
+
+    width: 100px;
+    height: 100px;
+
+    top: -100px;
+    left: -100px;
+
+    background: rgba(155, 131, 255, 0.1);
+
+    border-radius: 50%;
+
+    transition: all 0.6s ease;
+}
+
+.brand-card:hover::before {
+    top: -25px;
+    left: -25px;
+    transform: scale(2.5);
+}
+
+.brand-card > i,
+.brand-card > span {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* ==========================================
+   09. PRODUCT CARD ANIMATIONS
+========================================== */
+
+/* Product entrance is controlled by JS reveal system. */
+
+.product-card {
+    position: relative;
+}
+
+.product-image-box > img {
+    transition:
+        transform 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+        filter 0.5s ease,
+        opacity 0.6s ease;
+}
+
+.product-card:hover .product-image-box > img {
+    transform: scale(1.08);
+    filter: drop-shadow(
+        0 10px 20px rgba(121, 87, 245, 0.2)
+    );
+}
+
+.product-badge {
+    animation: badgeAppear 0.7s ease both;
+}
+
+.product-wishlist:hover i {
+    animation: heartBeat 0.5s ease;
+}
+
+
+/* ==========================================
+   10. PRODUCT QUICK VIEW
+========================================== */
+
+.product-quick-actions {
+    transition:
+        bottom 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+        opacity 0.3s ease;
+}
+
+.quick-view-btn {
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease;
+}
+
+.quick-view-btn:hover {
+    transform: translateY(-3px);
+    background: var(--primary-dark);
+}
+
+
+/* ==========================================
+   11. PROMOTIONAL BANNER
+========================================== */
+
+.promo-phone {
+    animation: promoPhoneFloat 5s ease-in-out infinite;
+}
+
+.promo-circle {
+    animation: promoCirclePulse 5s ease-in-out infinite;
+}
+
+.promo-glow {
+    animation: promoGlow 7s ease-in-out infinite alternate;
+}
+
+
+/* ==========================================
+   12. WHY ZENITH CARDS
+========================================== */
+
+.why-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.why-card::after {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 0;
+    height: 2px;
+
+    background: var(--gradient-primary);
+
+    transition: width 0.5s ease;
+}
+
+.why-card:hover::after {
+    width: 100%;
+}
+
+.why-icon {
+    transition:
+        transform 0.4s ease,
+        background 0.4s ease,
+        color 0.4s ease;
+}
+
+.why-card:hover .why-icon {
+    transform: translateY(-4px);
+}
+
+
+/* ==========================================
+   13. NEWSLETTER ANIMATIONS
+========================================== */
+
+.newsletter-box {
+    animation: newsletterEntrance 1s ease both;
+}
+
+.newsletter-input {
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.newsletter-input:focus-within {
+    border-color: var(--primary-light);
+
+    box-shadow:
+        0 0 20px rgba(121, 87, 245, 0.12);
+}
+
+.newsletter-input button:hover {
+    transform: translateX(2px);
+}
+
+
+/* ==========================================
+   14. FOOTER SOCIAL ANIMATIONS
+========================================== */
+
+.footer-socials a {
+    transition:
+        transform 0.35s ease,
+        background 0.35s ease,
+        color 0.35s ease;
+}
+
+.footer-socials a:hover {
+    transform: translateY(-5px) rotate(5deg);
+}
+
+
+/* ==========================================
+   15. SCROLL REVEAL SYSTEM
+========================================== */
+
+/*
+   IMPORTANT:
+   animations.js adds the .revealed class.
+   Keep these selectors synchronized.
+*/
+
+.reveal,
+.reveal-up {
+    opacity: 0;
+    transform: translateY(35px);
+
+    transition:
+        opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+        transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-left {
+    opacity: 0;
+    transform: translateX(-35px);
+
+    transition:
+        opacity 0.7s ease,
+        transform 0.7s ease;
+}
+
+.reveal-right {
+    opacity: 0;
+    transform: translateX(35px);
+
+    transition:
+        opacity 0.7s ease,
+        transform 0.7s ease;
+}
+
+.reveal-scale {
+    opacity: 0;
+    transform: scale(0.9);
+
+    transition:
+        opacity 0.7s ease,
+        transform 0.7s ease;
+}
+
+.revealed {
+    opacity: 1 !important;
+    transform: translate(0, 0) scale(1) !important;
+}
+
+
+/* Stagger effects */
+
+.stagger-item:nth-child(1) {
+    transition-delay: 0.1s;
+}
+
+.stagger-item:nth-child(2) {
+    transition-delay: 0.2s;
+}
+
+.stagger-item:nth-child(3) {
+    transition-delay: 0.3s;
+}
+
+.stagger-item:nth-child(4) {
+    transition-delay: 0.4s;
+}
+
+
+/* ==========================================
+   16. SEARCH ANIMATIONS
+========================================== */
+
+.search-overlay {
+    transition:
+        opacity 0.4s ease,
+        visibility 0.4s ease;
+}
+
+.search-box {
+    transition:
+        transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.search-close:hover {
+    transform: rotate(90deg);
+    background: var(--primary);
+}
+
+
+/* ==========================================
+   17. MODAL ANIMATIONS
+========================================== */
+
+.quick-view-modal {
+    transition:
+        opacity 0.35s ease,
+        visibility 0.35s ease;
+}
+
+.quick-view-content {
+    transition:
+        transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.modal-close {
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease;
+}
+
+.modal-close:hover {
+    transform: rotate(90deg);
+    background: #e64d76;
+}
+
+
+/* ==========================================
+   18. TOAST ANIMATIONS
+========================================== */
+
+.toast-message {
+    animation: toastSlideIn 0.4s ease both;
+}
+
+.toast-message.removing {
+    animation: toastSlideOut 0.3s ease forwards;
+}
+
+
+/* ==========================================
+   19. SCROLL INDICATOR
+========================================== */
+
+.scroll-line {
+    position: relative;
+    overflow: hidden;
+}
+
+.scroll-line::after {
+    content: "";
+
+    position: absolute;
+    left: -100%;
+    top: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: white;
+
+    animation: scrollIndicator 2s ease-in-out infinite;
+}
+
+
+/* ==========================================
+   20. SCROLL PROGRESS
+========================================== */
+
+.scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 0;
+    height: 3px;
+
+    background: linear-gradient(
+        90deg,
+        #8b5cf6,
+        #22d3ee
+    );
+
+    z-index: 99999;
+    pointer-events: none;
+}
+
+
+/* ==========================================
+   21. BACK TO TOP
+========================================== */
+
+.back-to-top {
+    position: fixed;
+
+    right: 25px;
+    bottom: 25px;
+
+    width: 48px;
+    height: 48px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #111827;
+    color: #ffffff;
+
+    font-size: 24px;
+
+    cursor: pointer;
+
+    z-index: 999;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateY(15px);
+
+    transition:
+        opacity 0.3s ease,
+        visibility 0.3s ease,
+        transform 0.3s ease,
+        background 0.3s ease;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.back-to-top:hover {
+    background: #6d5dfc;
+    transform: translateY(-5px);
+}
+
+
+/* ==========================================
+   22. NAVBAR SCROLL
+========================================== */
+
+.navbar,
+.main-navbar,
+.site-header,
+header {
+    transition:
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.navbar-scrolled {
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+/* ==========================================
+   23. IMAGE REVEAL
+========================================== */
+
+.product-card img,
+.category-card img,
+.hero-image {
+    opacity: 0;
+
+    transition:
+        opacity 0.6s ease,
+        transform 0.6s ease;
+}
+
+.product-card img.image-visible,
+.category-card img.image-visible,
+.hero-image.image-visible {
+    opacity: 1;
+}
+
+
+/* ==========================================
+   24. PAGE TRANSITIONS
+========================================== */
+
+body {
+    opacity: 1;
+    transition: opacity 0.22s ease;
+}
+
+body.page-leaving {
+    opacity: 0;
+}
+
+body.page-loaded {
+    opacity: 1;
+}
+
+
+/* ==========================================
+   25. INTERACTIVE HOVER EFFECTS
+========================================== */
+
+.brand-card,
+.why-card,
+.product-card {
+    transition:
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.brand-card:hover,
+.why-card:hover {
+    box-shadow:
+        0 12px 35px rgba(15, 23, 42, 0.08);
+}
+
+
+/* ==========================================
+   26. MOBILE ANIMATION ADJUSTMENTS
+========================================== */
+
+@media (max-width: 768px) {
+
+    .hero-phone-image {
+        animation:
+            phoneEntrance 1s ease both,
+            phoneFloating 6s ease-in-out 1s infinite;
+    }
+
+    .hero-floating-label {
+        animation-duration: 5s;
+    }
+
+    .back-to-top {
+        right: 16px;
+        bottom: 16px;
+
+        width: 44px;
+        height: 44px;
+
+        font-size: 21px;
+    }
+
+    .reveal,
+    .reveal-up {
+        transform: translateY(22px);
+    }
+
+    .reveal-left {
+        transform: translateX(-22px);
+    }
+
+    .reveal-right {
+        transform: translateX(22px);
+    }
+}
+
+
+/* ==========================================
+   27. ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+    .reveal,
+    .reveal-up,
+    .reveal-left,
+    .reveal-right,
+    .reveal-scale,
+    .product-card img,
+    .category-card img,
+    .hero-image {
+        opacity: 1 !important;
+        transform: none !important;
+    }
+
+    body {
+        opacity: 1 !important;
+    }
+
+}

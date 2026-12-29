@@ -1,0 +1,987 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Discover Zenith Mobiles - your destination for premium smartphones, trusted technology and exceptional customer experience.">
+
+    <title>About Us | Zenith Mobiles</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="../assets/images/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Main Stylesheets -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/utilities.css">
+
+    <style>
+        /* =====================================
+           ZENITH MOBILES - ABOUT PAGE
+        ===================================== */
+
+        .about-page {
+            background: #ffffff;
+            color: #151923;
+            overflow: hidden;
+        }
+
+        .about-container {
+            width: min(1180px, calc(100% - 48px));
+            margin: auto;
+        }
+
+        /* HERO */
+
+        .about-hero {
+            position: relative;
+            min-height: 530px;
+            display: flex;
+            align-items: center;
+            background:
+                radial-gradient(circle at 85% 30%, rgba(80, 130, 255, .17), transparent 28%),
+                linear-gradient(135deg, #0b1220, #172849 65%, #101b32);
+            color: #ffffff;
+            padding: 100px 0;
+        }
+
+        .about-hero::before {
+            content: "";
+            position: absolute;
+            width: 420px;
+            height: 420px;
+            right: 5%;
+            top: 10%;
+            border: 1px solid rgba(255,255,255,.12);
+            border-radius: 50%;
+            box-shadow:
+                0 0 0 45px rgba(255,255,255,.025),
+                0 0 0 90px rgba(255,255,255,.02);
+        }
+
+        .about-hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 720px;
+        }
+
+        .about-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 9px 15px;
+            border: 1px solid rgba(255,255,255,.2);
+            border-radius: 50px;
+            color: #b7ccff;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 25px;
+        }
+
+        .about-eyebrow span {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: #72a0ff;
+        }
+
+        .about-hero h1 {
+            font-family: "Manrope", sans-serif;
+            font-size: clamp(42px, 6vw, 72px);
+            line-height: 1.12;
+            font-weight: 800;
+            letter-spacing: -3px;
+            margin-bottom: 24px;
+        }
+
+        .about-hero h1 span {
+            color: #83aaff;
+        }
+
+        .about-hero p {
+            max-width: 590px;
+            color: #c2cada;
+            font-size: 16px;
+            line-height: 1.9;
+            margin-bottom: 34px;
+        }
+
+        .about-hero-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            padding: 15px 24px;
+            background: #ffffff;
+            color: #14213d;
+            border-radius: 9px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 800;
+            transition: .3s ease;
+        }
+
+        .about-hero-btn:hover {
+            background: #a9c4ff;
+            transform: translateY(-4px);
+        }
+
+        /* INTRODUCTION */
+
+        .about-intro {
+            padding: 110px 0;
+        }
+
+        .about-intro-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 80px;
+        }
+
+        .about-label {
+            color: #3269d7;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 17px;
+        }
+
+        .about-intro h2,
+        .about-section-heading h2 {
+            font-family: "Manrope", sans-serif;
+            font-size: clamp(30px, 4vw, 43px);
+            font-weight: 800;
+            line-height: 1.25;
+            letter-spacing: -1.5px;
+            margin-bottom: 22px;
+        }
+
+        .about-intro h2 span {
+            color: #3269d7;
+        }
+
+        .about-intro-text {
+            color: #737b8b;
+            font-size: 15px;
+            line-height: 1.9;
+            margin-bottom: 18px;
+        }
+
+        .about-visual {
+            min-height: 400px;
+            position: relative;
+            display: grid;
+            place-items: center;
+            background: linear-gradient(145deg, #edf3ff, #dce7fb);
+            border-radius: 25px;
+            overflow: hidden;
+        }
+
+        .about-visual-circle {
+            position: absolute;
+            width: 270px;
+            height: 270px;
+            border-radius: 50%;
+            border: 1px solid rgba(50,105,215,.2);
+            box-shadow:
+                0 0 0 35px rgba(50,105,215,.035),
+                0 0 0 70px rgba(50,105,215,.025);
+        }
+
+        .about-phone {
+            position: relative;
+            width: 155px;
+            height: 290px;
+            border: 8px solid #17233c;
+            border-radius: 30px;
+            background: linear-gradient(145deg, #477fe9, #152d60);
+            box-shadow: 0 30px 60px rgba(19,42,89,.3);
+            transform: rotate(-9deg);
+        }
+
+        .about-phone::before {
+            content: "";
+            position: absolute;
+            width: 55px;
+            height: 13px;
+            top: 8px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #101827;
+            border-radius: 20px;
+        }
+
+        .about-phone::after {
+            content: "ZENITH";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: #ffffff;
+            font-size: 17px;
+            font-weight: 800;
+            letter-spacing: 3px;
+        }
+
+        .about-floating-card {
+            position: absolute;
+            right: 25px;
+            bottom: 35px;
+            background: #ffffff;
+            padding: 15px 19px;
+            border-radius: 12px;
+            box-shadow: 0 12px 35px rgba(0,0,0,.1);
+        }
+
+        .about-floating-card strong {
+            display: block;
+            font-size: 14px;
+            color: #17233c;
+        }
+
+        .about-floating-card small {
+            color: #858d9c;
+            font-size: 11px;
+        }
+
+        /* STATS */
+
+        .about-stats {
+            padding: 65px 0;
+            background: #f5f7fb;
+        }
+
+        .about-stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+        }
+
+        .about-stat {
+            text-align: center;
+            padding: 15px;
+        }
+
+        .about-stat h3 {
+            color: #245bc5;
+            font-family: "Manrope", sans-serif;
+            font-size: 39px;
+            font-weight: 800;
+            margin-bottom: 7px;
+        }
+
+        .about-stat p {
+            color: #7b8494;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        /* MISSION */
+
+        .about-mission {
+            padding: 105px 0;
+        }
+
+        .about-section-heading {
+            max-width: 650px;
+            margin: 0 auto 55px;
+            text-align: center;
+        }
+
+        .about-section-heading p {
+            color: #7b8494;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .about-values-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .about-value-card {
+            padding: 35px 28px;
+            border: 1px solid #e9edf4;
+            border-radius: 17px;
+            background: #ffffff;
+            transition: .3s ease;
+        }
+
+        .about-value-card:hover {
+            transform: translateY(-8px);
+            border-color: #b8ceff;
+            box-shadow: 0 18px 45px rgba(30,70,140,.08);
+        }
+
+        .about-value-icon {
+            width: 55px;
+            height: 55px;
+            display: grid;
+            place-items: center;
+            background: #edf3ff;
+            color: #3269d7;
+            font-size: 23px;
+            border-radius: 14px;
+            margin-bottom: 25px;
+        }
+
+        .about-value-card h3 {
+            font-size: 18px;
+            margin-bottom: 13px;
+        }
+
+        .about-value-card p {
+            color: #7b8494;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        /* WHY ZENITH */
+
+        .about-why {
+            padding: 100px 0;
+            background: #101a2e;
+            color: #ffffff;
+        }
+
+        .about-why-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 75px;
+            align-items: center;
+        }
+
+        .about-why h2 {
+            font-family: "Manrope", sans-serif;
+            font-size: clamp(32px, 4vw, 45px);
+            line-height: 1.25;
+            letter-spacing: -1.5px;
+            margin-bottom: 20px;
+        }
+
+        .about-why-description {
+            color: #aab6ca;
+            font-size: 14px;
+            line-height: 1.9;
+        }
+
+        .about-benefit-list {
+            display: grid;
+            gap: 20px;
+        }
+
+        .about-benefit {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            padding: 18px;
+            border: 1px solid rgba(255,255,255,.1);
+            border-radius: 12px;
+            background: rgba(255,255,255,.035);
+        }
+
+        .about-benefit-icon {
+            width: 38px;
+            height: 38px;
+            flex-shrink: 0;
+            display: grid;
+            place-items: center;
+            background: #24447f;
+            color: #b8d0ff;
+            border-radius: 10px;
+        }
+
+        .about-benefit h3 {
+            font-size: 14px;
+            margin-bottom: 6px;
+        }
+
+        .about-benefit p {
+            color: #aab6ca;
+            font-size: 12px;
+            line-height: 1.7;
+        }
+
+        /* CTA */
+
+        .about-cta {
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .about-cta-box {
+            padding: 75px 30px;
+            background: linear-gradient(135deg, #eaf1ff, #f5f7ff);
+            border-radius: 22px;
+        }
+
+        .about-cta h2 {
+            font-family: "Manrope", sans-serif;
+            font-size: clamp(30px, 4vw, 43px);
+            font-weight: 800;
+            letter-spacing: -1.5px;
+            margin-bottom: 15px;
+        }
+
+        .about-cta p {
+            color: #737b8b;
+            font-size: 14px;
+            margin-bottom: 28px;
+        }
+
+        .about-cta-btn {
+            display: inline-block;
+            padding: 15px 28px;
+            background: #245bc5;
+            color: #ffffff;
+            border-radius: 9px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 700;
+            transition: .3s ease;
+        }
+
+        .about-cta-btn:hover {
+            background: #173f91;
+            transform: translateY(-3px);
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 900px) {
+
+            .about-intro-grid,
+            .about-why-grid {
+                grid-template-columns: 1fr;
+                gap: 45px;
+            }
+
+            .about-values-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .about-stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+        @media (max-width: 600px) {
+
+            .about-container {
+                width: min(100% - 32px, 1180px);
+            }
+
+            .about-hero {
+                min-height: 470px;
+                padding: 80px 0;
+            }
+
+            .about-hero h1 {
+                letter-spacing: -2px;
+            }
+
+            .about-hero::before {
+                width: 230px;
+                height: 230px;
+                right: -90px;
+                top: 20%;
+            }
+
+            .about-intro,
+            .about-mission,
+            .about-why,
+            .about-cta {
+                padding: 70px 0;
+            }
+
+            .about-values-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-stats-grid {
+                gap: 15px;
+            }
+
+            .about-stat h3 {
+                font-size: 30px;
+            }
+
+            .about-visual {
+                min-height: 340px;
+            }
+
+            .about-cta-box {
+                padding: 55px 20px;
+            }
+
+        }
+    </style>
+
+</head>
+
+<body class="about-page">
+
+    <!-- HEADER -->
+    <header class="navbar">
+
+        <div class="about-container">
+
+            <div style="display:flex;align-items:center;justify-content:space-between;min-height:80px;gap:20px;">
+
+                <a href="../index.html" style="text-decoration:none;color:inherit;font-size:23px;font-weight:800;letter-spacing:-1px;">
+                    ZENITH<span style="color:#3269d7;">.</span>
+                </a>
+
+                <nav class="nav-links" id="mainNavigation" style="display:flex;align-items:center;gap:27px;">
+
+                    <a href="../index.html" style="text-decoration:none;color:inherit;font-size:13px;font-weight:600;">Home</a>
+
+                    <a href="products.html" style="text-decoration:none;color:inherit;font-size:13px;font-weight:600;">Products</a>
+
+                    <a href="about.html" style="text-decoration:none;color:#3269d7;font-size:13px;font-weight:700;">About</a>
+
+                    <a href="contact.html" style="text-decoration:none;color:inherit;font-size:13px;font-weight:600;">Contact</a>
+
+                </nav>
+
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" style="display:none;">
+                    ☰
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <main>
+
+        <section class="about-hero">
+
+            <div class="about-container">
+
+                <div class="about-hero-content reveal-up">
+
+                    <div class="about-eyebrow">
+                        <span></span>
+                        ABOUT ZENITH MOBILES
+                    </div>
+
+                    <h1>
+                        Technology That
+                        Moves You <span>Forward.</span>
+                    </h1>
+
+                    <p>
+                        We believe choosing a smartphone should be an exciting experience.
+                        Discover a world of innovation, trusted products and technology
+                        designed to make everyday life better.
+                    </p>
+
+                    <a href="products.html" class="about-hero-btn">
+                        Explore Our Collection →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTRODUCTION -->
+
+        <section class="about-intro">
+
+            <div class="about-container">
+
+                <div class="about-intro-grid">
+
+                    <div class="reveal-left">
+
+                        <div class="about-label">WHO WE ARE</div>
+
+                        <h2>
+                            More Than Just
+                            <span>A Mobile Store.</span>
+                        </h2>
+
+                        <p class="about-intro-text">
+                            Zenith Mobiles is a modern smartphone shopping destination
+                            built around technology, simplicity and customer experience.
+                        </p>
+
+                        <p class="about-intro-text">
+                            Our goal is to make discovering your next smartphone
+                            easier through a carefully presented collection of
+                            popular devices, clear product information and a
+                            convenient shopping experience.
+                        </p>
+
+                        <p class="about-intro-text">
+                            From exploring the latest innovations to finding
+                            a device that fits your everyday needs, we want
+                            every step to feel simple and seamless.
+                        </p>
+
+                    </div>
+
+                    <div class="about-visual reveal-right">
+
+                        <div class="about-visual-circle"></div>
+
+                        <div class="about-phone"></div>
+
+                        <div class="about-floating-card">
+
+                            <strong>ZENITH MOBILES</strong>
+                            <small>Discover What's Next.</small>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+
+        <section class="about-stats">
+
+            <div class="about-container">
+
+                <div class="about-stats-grid">
+
+                    <div class="about-stat reveal-up">
+                        <h3>01</h3>
+                        <p>Customer First Approach</p>
+                    </div>
+
+                    <div class="about-stat reveal-up">
+                        <h3>100%</h3>
+                        <p>Focus on Experience</p>
+                    </div>
+
+                    <div class="about-stat reveal-up">
+                        <h3>24/7</h3>
+                        <p>Digital Accessibility</p>
+                    </div>
+
+                    <div class="about-stat reveal-up">
+                        <h3>∞</h3>
+                        <p>Passion for Technology</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- OUR VALUES -->
+
+        <section class="about-mission">
+
+            <div class="about-container">
+
+                <div class="about-section-heading reveal-up">
+
+                    <div class="about-label">WHAT DRIVES US</div>
+
+                    <h2>
+                        Built Around
+                        <span>Better Experiences.</span>
+                    </h2>
+
+                    <p>
+                        Our approach is guided by a few simple principles
+                        that shape the Zenith Mobiles experience.
+                    </p>
+
+                </div>
+
+
+                <div class="about-values-grid">
+
+                    <article class="about-value-card reveal-up">
+
+                        <div class="about-value-icon">✦</div>
+
+                        <h3>Innovation</h3>
+
+                        <p>
+                            We celebrate the latest developments in smartphone
+                            technology and bring exciting devices into one place.
+                        </p>
+
+                    </article>
+
+
+                    <article class="about-value-card reveal-up">
+
+                        <div class="about-value-icon">◇</div>
+
+                        <h3>Trust & Transparency</h3>
+
+                        <p>
+                            We believe clear information and straightforward
+                            shopping experiences help customers make confident decisions.
+                        </p>
+
+                    </article>
+
+
+                    <article class="about-value-card reveal-up">
+
+                        <div class="about-value-icon">♡</div>
+
+                        <h3>Customer Focus</h3>
+
+                        <p>
+                            Every part of our experience is designed with
+                            convenience, usability and customer satisfaction in mind.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- WHY CHOOSE US -->
+
+        <section class="about-why">
+
+            <div class="about-container">
+
+                <div class="about-why-grid">
+
+                    <div class="reveal-left">
+
+                        <div class="about-label" style="color:#8db4ff;">
+                            THE ZENITH DIFFERENCE
+                        </div>
+
+                        <h2>
+                            A Smarter Way
+                            To Explore Technology.
+                        </h2>
+
+                        <p class="about-why-description">
+                            We bring together a clean shopping experience,
+                            organised product discovery and useful features
+                            to help you explore smartphones with confidence.
+                        </p>
+
+                    </div>
+
+
+                    <div class="about-benefit-list reveal-right">
+
+                        <div class="about-benefit">
+
+                            <div class="about-benefit-icon">✓</div>
+
+                            <div>
+                                <h3>Curated Smartphone Collection</h3>
+                                <p>
+                                    Explore a selection of popular smartphone models
+                                    in one convenient destination.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="about-benefit">
+
+                            <div class="about-benefit-icon">⌕</div>
+
+                            <div>
+                                <h3>Easy Product Discovery</h3>
+                                <p>
+                                    Find products through convenient search
+                                    and organised product categories.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="about-benefit">
+
+                            <div class="about-benefit-icon">♡</div>
+
+                            <div>
+                                <h3>Personalised Wishlist</h3>
+                                <p>
+                                    Keep track of products you are interested
+                                    in through your wishlist.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="about-benefit">
+
+                            <div class="about-benefit-icon">⇄</div>
+
+                            <div>
+                                <h3>Compare Your Choices</h3>
+                                <p>
+                                    Review selected smartphone features
+                                    side by side before making a decision.
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CALL TO ACTION -->
+
+        <section class="about-cta">
+
+            <div class="about-container">
+
+                <div class="about-cta-box reveal-up">
+
+                    <div class="about-label">YOUR NEXT DEVICE STARTS HERE</div>
+
+                    <h2>
+                        Ready to Discover
+                        Something Better?
+                    </h2>
+
+                    <p>
+                        Explore our smartphone collection and find
+                        a device that matches your world.
+                    </p>
+
+                    <a href="products.html" class="about-cta-btn">
+                        Explore Smartphones →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <div class="footer-grid">
+
+                <div class="footer-brand">
+
+                    <a href="../index.html" class="footer-logo">
+                        <span class="footer-logo-text">ZENITH<span>.</span></span>
+                    </a>
+
+                    <p class="footer-brand-description">
+                        Discover technology that moves you forward.
+                        Explore smartphones with a modern shopping experience.
+                    </p>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>Explore</h3>
+
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>Quick Links</h3>
+
+                    <ul class="footer-links">
+                        <li><a href="wishlist.html">Wishlist</a></li>
+                        <li><a href="cart.html">Shopping Cart</a></li>
+                        <li><a href="compare.html">Compare Products</a></li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p class="footer-copyright">
+                    © <span class="current-year" id="currentYear"></span>
+                    Zenith Mobiles. All rights reserved.
+                </p>
+
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="../js/script.js"></script>
+    <script src="../js/animations.js"></script>
+
+</body>
+
+</html>

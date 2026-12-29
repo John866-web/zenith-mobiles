@@ -1,0 +1,500 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Review your selected smartphones and complete your shopping at Zenith Mobiles.">
+
+    <meta name="theme-color" content="#080B14">
+
+    <title>Shopping Cart | ZENITH MOBILES</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- PROJECT CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/cart.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/components.css">
+
+</head>
+
+<body>
+
+    <!-- =================================================
+         HEADER
+    ================================================== -->
+
+    <header class="main-header">
+
+        <div class="header-container">
+
+            <a href="../index.html" class="logo" aria-label="Zenith Mobiles Home">
+
+                <div class="logo-icon">
+                    <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+                </div>
+
+                <div class="logo-text">
+                    <h2>ZENITH<span>.</span></h2>
+                    <small>MOBILES</small>
+                </div>
+
+            </a>
+
+            <nav class="navigation" id="navigation" aria-label="Main navigation">
+
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="products.html" class="nav-link">Smartphones</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+
+            </nav>
+
+            <div class="header-actions">
+
+                <a href="wishlist.html"
+                    class="header-icon"
+                    aria-label="Wishlist">
+
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+
+                    <span class="action-count" id="wishlistCount">0</span>
+
+                </a>
+
+                <a href="cart.html"
+                    class="header-icon cart-trigger"
+                    aria-label="Shopping Cart">
+
+                    <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+
+                    <span class="action-count" id="cartCount">0</span>
+
+                </a>
+
+                <a href="products.html" class="header-cta">
+
+                    Continue Shopping
+
+                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+
+                </a>
+
+                <button
+                    type="button"
+                    class="mobile-menu-btn"
+                    id="mobileMenuBtn"
+                    aria-label="Toggle navigation"
+                    aria-controls="navigation"
+                    aria-expanded="false">
+
+                    <i class="fa-solid fa-bars" aria-hidden="true"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- =================================================
+         MAIN CART PAGE
+    ================================================== -->
+
+    <main class="cart-page">
+
+        <div class="cart-container">
+
+            <!-- PAGE HEADER -->
+
+            <div class="cart-header">
+
+                <span class="section-label">YOUR SELECTION</span>
+
+                <h1>Shopping Cart</h1>
+
+                <p>
+                    Review your selected devices before proceeding
+                    to checkout.
+                </p>
+
+            </div>
+
+
+            <!-- CART LAYOUT -->
+
+            <div class="cart-layout">
+
+
+                <!-- =====================================
+                     CART ITEMS
+                ====================================== -->
+
+                <section class="cart-main" aria-label="Shopping cart items">
+
+                    <div class="cart-items-wrapper">
+
+                        <div class="cart-items-header">
+
+                            <div>
+
+                                <h2>Your Items</h2>
+
+                                <span class="cart-items-caption">
+                                    Your selected products
+                                </span>
+
+                            </div>
+
+                            <button
+                                type="button"
+                                class="clear-cart-btn"
+                                id="clearCart">
+
+                                <i class="fa-regular fa-trash-can"
+                                    aria-hidden="true"></i>
+
+                                Clear Cart
+
+                            </button>
+
+                        </div>
+
+
+                        <!-- DYNAMIC CART PRODUCTS -->
+
+                        <div id="cartItems" aria-live="polite">
+
+                            <!-- Products rendered by cart.js -->
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- CONTINUE SHOPPING -->
+
+                    <a href="products.html" class="continue-shopping">
+
+                        <i class="fa-solid fa-arrow-left"
+                            aria-hidden="true"></i>
+
+                        Continue Shopping
+
+                    </a>
+
+                </section>
+
+
+                <!-- =====================================
+                     ORDER SUMMARY
+                ====================================== -->
+
+                <aside class="cart-sidebar" aria-label="Order summary">
+
+                    <div class="cart-summary order-summary">
+
+                        <h2>Order Summary</h2>
+
+                        <p class="summary-description">
+                            Your purchase details
+                        </p>
+
+
+                        <!-- PRICE DETAILS -->
+
+                        <div class="summary-row">
+
+                            <span>Subtotal</span>
+
+                            <strong id="cartSubtotal">₹0</strong>
+
+                        </div>
+
+                        <div class="summary-row discount-row">
+
+                            <span>Discount</span>
+
+                            <strong
+                                id="cartDiscount"
+                                class="discount-value">₹0</strong>
+
+                        </div>
+
+                        <div class="summary-divider"></div>
+
+
+                        <!-- TOTAL -->
+
+                        <div class="summary-total">
+
+                            <span>Total Amount</span>
+
+                            <strong id="cartTotal">₹0</strong>
+
+                        </div>
+
+
+                        <!-- COUPON SECTION -->
+
+                        <div class="coupon-section">
+
+                            <label for="couponInput">
+                                Have a promo code?
+                            </label>
+
+                            <div class="coupon-input-group">
+
+                                <input
+                                    type="text"
+                                    id="couponInput"
+                                    class="coupon-input"
+                                    placeholder="Enter coupon code"
+                                    autocomplete="off"
+                                    aria-describedby="couponMessage">
+
+                                <button
+                                    type="button"
+                                    id="applyCoupon"
+                                    class="apply-coupon-btn">
+
+                                    Apply
+
+                                </button>
+
+                            </div>
+
+                            <p
+                                id="couponMessage"
+                                class="coupon-message"
+                                aria-live="polite">
+                            </p>
+
+
+                            <!-- AVAILABLE COUPONS -->
+
+                            <div class="available-coupons">
+
+                                <small>Available demo coupons</small>
+
+                                <div class="coupon-tags">
+
+                                    <span>ZENITH10</span>
+                                    <span>WELCOME15</span>
+                                    <span>MOBILE5</span>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- CHECKOUT BUTTON -->
+
+                        <a href="checkout.html" class="checkout-btn">
+
+                            Proceed to Checkout
+
+                            <i class="fa-solid fa-arrow-right"
+                                aria-hidden="true"></i>
+
+                        </a>
+
+                        <p class="checkout-note">
+
+                            <i class="fa-solid fa-lock"
+                                aria-hidden="true"></i>
+
+                            Secure checkout experience
+
+                        </p>
+
+                    </div>
+
+
+                    <!-- =================================
+                         TRUST INFORMATION
+                    ================================== -->
+
+                    <div class="cart-trust-card">
+
+                        <div class="cart-trust-item">
+
+                            <i class="fa-solid fa-shield-halved"
+                                aria-hidden="true"></i>
+
+                            <div>
+
+                                <strong>Secure Shopping</strong>
+
+                                <span>
+                                    Your cart stays saved locally.
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="cart-trust-item">
+
+                            <i class="fa-solid fa-truck-fast"
+                                aria-hidden="true"></i>
+
+                            <div>
+
+                                <strong>Delivery Information</strong>
+
+                                <span>
+                                    Delivery details at checkout.
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- =================================================
+         FOOTER
+    ================================================== -->
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <div class="footer-grid">
+
+
+                <!-- FOOTER BRAND -->
+
+                <div class="footer-brand">
+
+                    <a href="../index.html" class="footer-logo">
+
+                        <span class="footer-logo-icon">
+
+                            <i class="fa-solid fa-bolt"
+                                aria-hidden="true"></i>
+
+                        </span>
+
+                        <span class="footer-logo-text">
+                            ZENITH<span>.</span>
+                        </span>
+
+                    </a>
+
+                    <p class="footer-brand-description">
+
+                        Discover technology that moves you forward.
+                        Explore the latest smartphones at Zenith Mobiles.
+
+                    </p>
+
+                </div>
+
+
+                <!-- EXPLORE LINKS -->
+
+                <div class="footer-column">
+
+                    <h3>Explore</h3>
+
+                    <ul class="footer-links">
+
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="products.html">Smartphones</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- ACCOUNT LINKS -->
+
+                <div class="footer-column">
+
+                    <h3>Your Account</h3>
+
+                    <ul class="footer-links">
+
+                        <li><a href="wishlist.html">Wishlist</a></li>
+                        <li><a href="cart.html">Shopping Cart</a></li>
+                        <li><a href="compare.html">Compare Products</a></li>
+                        <li><a href="checkout.html">Checkout</a></li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- FOOTER BOTTOM -->
+
+            <div class="footer-bottom">
+
+                <p class="footer-copyright">
+
+                    © <span id="currentYear"></span>
+
+                    ZENITH MOBILES. All rights reserved.
+
+                </p>
+
+                <div class="footer-bottom-links">
+
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Support</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =================================================
+         JAVASCRIPT
+    ================================================== -->
+
+    <script src="../js/cart.js"></script>
+    <script src="../js/script.js"></script>
+    <script src="../js/animations.js"></script>
+
+</body>
+
+</html>

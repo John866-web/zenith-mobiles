@@ -1,0 +1,770 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Contact Zenith Mobiles for product enquiries, shopping assistance and customer support.">
+
+    <title>Contact Us | Zenith Mobiles</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/utilities.css">
+
+    <style>
+        /* =====================================
+           ZENITH MOBILES - CONTACT PAGE
+        ===================================== */
+
+        .contact-page {
+            background: #fff;
+            color: #172033;
+        }
+
+        .contact-container {
+            width: min(1160px, calc(100% - 40px));
+            margin: auto;
+        }
+
+        /* HERO */
+
+        .contact-hero {
+            position: relative;
+            overflow: hidden;
+            padding: 95px 0 105px;
+            color: #fff;
+            background:
+                radial-gradient(circle at 85% 15%, rgba(81,130,255,.2), transparent 30%),
+                linear-gradient(130deg, #101a2e, #1a315b);
+        }
+
+        .contact-hero::after {
+            content: "";
+            position: absolute;
+            width: 350px;
+            height: 350px;
+            right: 8%;
+            bottom: -220px;
+            border: 1px solid rgba(255,255,255,.14);
+            border-radius: 50%;
+            box-shadow: 0 0 0 40px rgba(255,255,255,.025);
+        }
+
+        .contact-hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 690px;
+        }
+
+        .contact-eyebrow {
+            display: inline-block;
+            padding: 9px 15px;
+            border: 1px solid rgba(255,255,255,.2);
+            border-radius: 30px;
+            color: #a9c5ff;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            margin-bottom: 22px;
+        }
+
+        .contact-hero h1 {
+            font-family: "Manrope", sans-serif;
+            font-size: clamp(40px, 6vw, 68px);
+            line-height: 1.13;
+            letter-spacing: -2.5px;
+            margin-bottom: 20px;
+        }
+
+        .contact-hero h1 span {
+            color: #86aaff;
+        }
+
+        .contact-hero p {
+            max-width: 560px;
+            color: #c1cbdd;
+            font-size: 15px;
+            line-height: 1.9;
+        }
+
+        /* CONTACT CONTENT */
+
+        .contact-section {
+            padding: 90px 0;
+        }
+
+        .contact-layout {
+            display: grid;
+            grid-template-columns: .85fr 1.15fr;
+            gap: 55px;
+            align-items: start;
+        }
+
+        .contact-info-heading {
+            font-family: "Manrope", sans-serif;
+            font-size: 32px;
+            line-height: 1.3;
+            letter-spacing: -1px;
+            margin-bottom: 15px;
+        }
+
+        .contact-info-description {
+            color: #7c8596;
+            font-size: 14px;
+            line-height: 1.9;
+            margin-bottom: 35px;
+        }
+
+        .contact-info-list {
+            display: grid;
+            gap: 17px;
+        }
+
+        .contact-info-card {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            padding: 20px;
+            border: 1px solid #e9edf4;
+            border-radius: 13px;
+            background: #fff;
+            transition: .3s ease;
+        }
+
+        .contact-info-card:hover {
+            border-color: #b7ccfa;
+            transform: translateX(5px);
+            box-shadow: 0 10px 30px rgba(32,75,150,.06);
+        }
+
+        .contact-info-icon {
+            width: 43px;
+            height: 43px;
+            display: grid;
+            place-items: center;
+            flex-shrink: 0;
+            border-radius: 11px;
+            background: #edf3ff;
+            color: #3269d7;
+            font-size: 19px;
+        }
+
+        .contact-info-card h3 {
+            font-size: 14px;
+            margin-bottom: 7px;
+        }
+
+        .contact-info-card p {
+            color: #7c8596;
+            font-size: 12px;
+            line-height: 1.7;
+        }
+
+        /* FORM */
+
+        .contact-form-card {
+            padding: 38px;
+            border: 1px solid #e9edf4;
+            border-radius: 19px;
+            background: #fff;
+            box-shadow: 0 20px 60px rgba(20,40,80,.06);
+        }
+
+        .contact-form-heading {
+            font-family: "Manrope", sans-serif;
+            font-size: 25px;
+            font-weight: 800;
+            margin-bottom: 9px;
+        }
+
+        .contact-form-subtitle {
+            color: #8a93a2;
+            font-size: 13px;
+            line-height: 1.7;
+            margin-bottom: 28px;
+        }
+
+        .contact-form {
+            display: grid;
+            gap: 19px;
+        }
+
+        .contact-form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .contact-field {
+            display: grid;
+            gap: 9px;
+        }
+
+        .contact-field label {
+            color: #333e50;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .contact-field input,
+        .contact-field select,
+        .contact-field textarea {
+            width: 100%;
+            padding: 14px 15px;
+            border: 1px solid #e3e8f0;
+            border-radius: 9px;
+            outline: none;
+            background: #fafbfe;
+            color: #172033;
+            font-family: inherit;
+            font-size: 13px;
+            transition: .25s ease;
+        }
+
+        .contact-field input:focus,
+        .contact-field select:focus,
+        .contact-field textarea:focus {
+            border-color: #5283e2;
+            background: #fff;
+            box-shadow: 0 0 0 3px rgba(50,105,215,.1);
+        }
+
+        .contact-field textarea {
+            min-height: 135px;
+            resize: vertical;
+        }
+
+        .contact-submit {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            width: 100%;
+            padding: 16px;
+            border: none;
+            border-radius: 9px;
+            background: #245bc5;
+            color: #fff;
+            font-family: inherit;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            transition: .3s ease;
+        }
+
+        .contact-submit:hover {
+            background: #173f91;
+            transform: translateY(-2px);
+        }
+
+        .contact-form-message {
+            display: none;
+            padding: 13px;
+            border-radius: 8px;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        .contact-form-message.success {
+            display: block;
+            color: #166534;
+            background: #dcfce7;
+        }
+
+        .contact-form-message.error {
+            display: block;
+            color: #991b1b;
+            background: #fee2e2;
+        }
+
+        /* SUPPORT BANNER */
+
+        .contact-support {
+            padding: 0 0 90px;
+        }
+
+        .contact-support-box {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 25px;
+            padding: 38px 45px;
+            border-radius: 17px;
+            background: linear-gradient(120deg, #edf3ff, #f7f9ff);
+        }
+
+        .contact-support-box h2 {
+            font-family: "Manrope", sans-serif;
+            font-size: 23px;
+            margin-bottom: 9px;
+        }
+
+        .contact-support-box p {
+            color: #788396;
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        .contact-support-link {
+            display: inline-block;
+            flex-shrink: 0;
+            padding: 14px 22px;
+            background: #172d55;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 12px;
+            font-weight: 700;
+            transition: .3s ease;
+        }
+
+        .contact-support-link:hover {
+            background: #3269d7;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 900px) {
+
+            .contact-layout {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+        }
+
+        @media (max-width: 600px) {
+
+            .contact-hero {
+                padding: 75px 0;
+            }
+
+            .contact-section {
+                padding: 65px 0;
+            }
+
+            .contact-form-card {
+                padding: 25px 19px;
+            }
+
+            .contact-form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-support-box {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 30px 24px;
+            }
+
+            .contact-support-link {
+                width: 100%;
+                text-align: center;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body class="contact-page">
+
+    <!-- HEADER -->
+
+    <header class="navbar">
+
+        <div class="contact-container">
+
+            <div style="display:flex;align-items:center;justify-content:space-between;min-height:80px;gap:20px;">
+
+                <a href="../index.html" style="text-decoration:none;color:inherit;font-size:23px;font-weight:800;">
+                    ZENITH<span style="color:#3269d7;">.</span>
+                </a>
+
+                <nav class="nav-links" id="mainNavigation" style="display:flex;align-items:center;gap:27px;">
+
+                    <a href="../index.html" style="text-decoration:none;color:inherit;font-size:13px;font-weight:600;">Home</a>
+
+                    <a href="products.html" style="text-decoration:none;color:inherit;font-size:13px;font-weight:600;">Products</a>
+
+                    <a href="about.html" style="text-decoration:none;color:inherit;font-size:13px;font-weight:600;">About</a>
+
+                    <a href="contact.html" style="text-decoration:none;color:#3269d7;font-size:13px;font-weight:700;">Contact</a>
+
+                </nav>
+
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" style="display:none;">
+                    ☰
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="contact-hero">
+
+            <div class="contact-container">
+
+                <div class="contact-hero-content reveal-up">
+
+                    <div class="contact-eyebrow">
+                        WE'RE HERE TO HELP
+                    </div>
+
+                    <h1>
+                        Let's Start a
+                        <span>Conversation.</span>
+                    </h1>
+
+                    <p>
+                        Have a question about our smartphones or shopping experience?
+                        Send us a message and let us know how we can help.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+
+        <section class="contact-section">
+
+            <div class="contact-container">
+
+                <div class="contact-layout">
+
+                    <!-- CONTACT INFORMATION -->
+
+                    <div class="reveal-left">
+
+                        <div class="about-label">GET IN TOUCH</div>
+
+                        <h2 class="contact-info-heading">
+                            We'd Love to
+                            Hear From You.
+                        </h2>
+
+                        <p class="contact-info-description">
+                            Whether you need product information, shopping assistance
+                            or general support, you can reach us through this page.
+                        </p>
+
+
+                        <div class="contact-info-list">
+
+                            <div class="contact-info-card">
+
+                                <div class="contact-info-icon">✉</div>
+
+                                <div>
+                                    <h3>Email Support</h3>
+                                    <p>Use the contact form to send your enquiry.</p>
+                                </div>
+
+                            </div>
+
+
+                            <div class="contact-info-card">
+
+                                <div class="contact-info-icon">⌖</div>
+
+                                <div>
+                                    <h3>Location</h3>
+                                    <p>Online Shopping Experience</p>
+                                </div>
+
+                            </div>
+
+
+                            <div class="contact-info-card">
+
+                                <div class="contact-info-icon">◷</div>
+
+                                <div>
+                                    <h3>Support Enquiries</h3>
+                                    <p>Submit your message anytime through our form.</p>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- CONTACT FORM -->
+
+                    <div class="contact-form-card reveal-right">
+
+                        <h2 class="contact-form-heading">
+                            Send Us a Message
+                        </h2>
+
+                        <p class="contact-form-subtitle">
+                            Fill in the details below to share your enquiry.
+                        </p>
+
+
+                        <form class="contact-form" id="contactForm">
+
+                            <div class="contact-form-row">
+
+                                <div class="contact-field">
+
+                                    <label for="contactName">Full Name</label>
+
+                                    <input
+                                        type="text"
+                                        id="contactName"
+                                        name="name"
+                                        placeholder="Enter your name"
+                                        required
+                                        minlength="2"
+                                    >
+
+                                </div>
+
+
+                                <div class="contact-field">
+
+                                    <label for="contactEmail">Email Address</label>
+
+                                    <input
+                                        type="email"
+                                        id="contactEmail"
+                                        name="email"
+                                        placeholder="Enter your email"
+                                        required
+                                    >
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="contact-field">
+
+                                <label for="contactSubject">Subject</label>
+
+                                <select id="contactSubject" name="subject" required>
+
+                                    <option value="">Select an enquiry type</option>
+                                    <option value="Product Enquiry">Product Enquiry</option>
+                                    <option value="Order Assistance">Order Assistance</option>
+                                    <option value="General Question">General Question</option>
+                                    <option value="Feedback">Feedback</option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="contact-field">
+
+                                <label for="contactMessage">Your Message</label>
+
+                                <textarea
+                                    id="contactMessage"
+                                    name="message"
+                                    placeholder="Write your message here..."
+                                    required
+                                    minlength="10"
+                                ></textarea>
+
+                            </div>
+
+
+                            <div
+                                class="contact-form-message"
+                                id="contactFormMessage"
+                                role="status"
+                                aria-live="polite"
+                            ></div>
+
+
+                            <button type="submit" class="contact-submit">
+                                Send Message →
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SUPPORT CTA -->
+
+        <section class="contact-support">
+
+            <div class="contact-container">
+
+                <div class="contact-support-box reveal-up">
+
+                    <div>
+
+                        <h2>Looking for your next smartphone?</h2>
+
+                        <p>
+                            Explore our product collection and discover
+                            smartphones that match your preferences.
+                        </p>
+
+                    </div>
+
+                    <a href="products.html" class="contact-support-link">
+                        Explore Products →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <div class="footer-grid">
+
+                <div class="footer-brand">
+
+                    <a href="../index.html" class="footer-logo">
+                        <span class="footer-logo-text">ZENITH<span>.</span></span>
+                    </a>
+
+                    <p class="footer-brand-description">
+                        Discover technology that moves you forward.
+                        Explore smartphones with a modern shopping experience.
+                    </p>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>Explore</h3>
+
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>Quick Links</h3>
+
+                    <ul class="footer-links">
+                        <li><a href="wishlist.html">Wishlist</a></li>
+                        <li><a href="cart.html">Shopping Cart</a></li>
+                        <li><a href="compare.html">Compare Products</a></li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p class="footer-copyright">
+                    © <span class="current-year" id="currentYear"></span>
+                    Zenith Mobiles. All rights reserved.
+                </p>
+
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- MAIN JAVASCRIPT -->
+
+    <script src="../js/script.js"></script>
+    <script src="../js/animations.js"></script>
+
+
+    <!-- CONTACT FORM DEMO -->
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", () => {
+
+            const contactForm = document.getElementById("contactForm");
+
+            const messageBox = document.getElementById("contactFormMessage");
+
+            if (!contactForm || !messageBox) return;
+
+            contactForm.addEventListener("submit", (event) => {
+
+                event.preventDefault();
+
+                if (!contactForm.checkValidity()) {
+
+                    contactForm.reportValidity();
+                    return;
+
+                }
+
+                const name = document.getElementById("contactName").value.trim();
+
+                messageBox.className = "contact-form-message success";
+
+                messageBox.textContent =
+                    `Thank you, ${name}! Your message has been prepared successfully. This demo form does not send messages to a server.`;
+
+                contactForm.reset();
+
+            });
+
+        });
+
+    </script>
+
+</body>
+
+</html>
