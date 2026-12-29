@@ -29,6 +29,22 @@ A premium, modern and responsive smartphone e-commerce website designed to deliv
 
 ---
 
+## 📸 Preview
+
+<img width="1865" height="882" alt="01-home-hero" src="https://github.com/user-attachments/assets/b5a25312-35ee-465a-a1e0-4acc1fea4d86" />
+<img width="1617" height="640" alt="02-brands" src="https://github.com/user-attachments/assets/f33117a0-0a63-4be3-82a5-88d8e0b6015c" />
+<img width="1487" height="791" alt="03-featured-collection" src="https://github.com/user-attachments/assets/2b8ae090-2354-439a-94a1-aea30ad72da8" />
+<img width="1362" height="537" alt="04-special-offer" src="https://github.com/user-attachments/assets/8dab5836-e6dd-482d-ab10-5e4cf7bd02d6" />
+<img width="1537" height="633" alt="05-zenith-difference" src="https://github.com/user-attachments/assets/105be0cb-3b17-4795-8d5b-ed732b049cdf" />
+<img width="1768" height="801" alt="06-newsletter-footer" src="https://github.com/user-attachments/assets/0f03bfbf-d24d-4754-ae87-5d63a1a36c59" />
+<img width="1372" height="912" alt="07-smartphones" src="https://github.com/user-attachments/assets/6431c10e-af62-4bd5-b297-3192f304159e" />
+<img width="1317" height="857" alt="08-smartphones-collection" src="https://github.com/user-attachments/assets/39972052-05c8-491a-b8f0-136118856547" />
+<img width="1751" height="920" alt="09-wishlist" src="https://github.com/user-attachments/assets/8aaa58f5-e175-4322-a10d-e98d89293307" />
+<img width="1648" height="913" alt="10-shopping-cart" src="https://github.com/user-attachments/assets/13cacf71-6d08-45ab-b644-26b395592bbd" />
+<img width="1557" height="916" alt="11-contact" src="https://github.com/user-attachments/assets/50d4bdd6-6a33-4cb6-81ef-c7e4b690b988" />
+
+---
+
 ## 🛠️ Technologies Used
 
 - **HTML5** – Website structure and content.
