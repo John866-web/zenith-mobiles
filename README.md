@@ -134,6 +134,10 @@ The objective of ZENITH MOBILES is to develop a modern and user-friendly smartph
 
 ---
 
+⭐ If you like this project, consider giving the repository a star!
+
+---
+
 <p align="center">
   <b>⚡ ZENITH MOBILES</b>
   <br>
