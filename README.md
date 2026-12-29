@@ -5,6 +5,8 @@ A premium and modern smartphone e-commerce website designed to deliver a seamles
 
 ## 🎬 Demo Video
 
+https://john866-web.github.io/zenith-mobiles/
+
 A demonstration of the ZENITH MOBILES website, showcasing its design, navigation, product collections and shopping features.
 
 
@@ -41,49 +43,81 @@ The website focuses on a clean interface, smooth navigation and user-friendly fu
 
 ## 📁 Project Structure
 
-ZENITH-MOBILES/
-│
+zenith-mobiles/
+
 ├── index.html
-│
+
 ├── css/
+
 │   ├── animations.css
+
 │   ├── cart.css
+
 │   ├── checkout.css
+
 │   ├── compare.css
+
 │   ├── components.css
+
 │   ├── footer.css
+
 │   ├── order-success.css
+
 │   ├── product-details.css
+
 │   ├── products.css
+
 │   ├── responsive.css
+
 │   ├── search.css
+
 │   ├── style.css
+
 │   ├── utilities.css
+
 │   └── wishlist.css
-│
+
 ├── js/
+
 │   ├── animations.js
+
 │   ├── cart.js
+
 │   ├── checkout.js
+
 │   ├── compare.js
+
 │   ├── order-success.js
+
 │   ├── product-details.js
+
 │   ├── products.js
+
 │   ├── script.js
+
 │   ├── search.js
+
 │   └── wishlist.js
-│
+
 └── pages/
-    ├── about.html
-    ├── cart.html
-    ├── checkout.html
-    ├── compare.html
-    ├── contact.html
-    ├── order-success.html
-    ├── product-details.html
-    ├── products.html
-    └── wishlist.html
-```
+
+├── about.html
+
+├── cart.html
+
+├── checkout.html
+
+├── compare.html
+
+├── contact.html
+
+├── order-success.html
+
+├── product-details.html
+
+├── products.html
+
+└── wishlist.html
 
 ## 🎯 Project Objective
 
