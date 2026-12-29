@@ -8,19 +8,7 @@ A premium, modern and responsive smartphone e-commerce website designed to deliv
 
 ## 🌐 Live Website
 
-**ZENITH MOBILES – Live Experience**
-
-Explore the deployed website and experience its design, smartphone collections and shopping functionalities.
-
----
-
-## 🎬 Live Demo
-
-### Experience ZENITH MOBILES in Action
-
-The live demonstration presents the complete website experience, including the homepage, product collections, product details, search functionality, shopping cart, wishlist, product comparison and checkout process.
-
-**Project Demonstration:** A visual walkthrough of the website and its major functionalities.
+**[Visit ZENITH MOBILES](https://john866-web.github.io/zenith-mobiles/)**
 
 ---
 
@@ -122,7 +110,7 @@ The objective of ZENITH MOBILES is to develop a modern and user-friendly smartph
 
 **John Joel S.**
 
-**GitHub:** john866-web
+**GitHub:** [john866-web](https://github.com/john866-web)
 
 **Project Name:** ZENITH MOBILES
 
